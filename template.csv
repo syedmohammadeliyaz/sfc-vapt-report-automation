@@ -1,0 +1,3794 @@
+Plugin ID,CVE,CVSS v2.0 Base Score,Risk,Host,Protocol,Port,Name,Synopsis,Description,Solution,See Also,Plugin Output
+"10107","","","None","localhost","tcp","3000","HTTP Server Type and Version","A web server is running on the remote host.","This plugin attempts to determine the type and the version of the
+  remote web server.","n/a","","The remote web server type is :
+
+ntopng 6.7.260312 (x64)"
+"10107","","","None","localhost","tcp","8834","HTTP Server Type and Version","A web server is running on the remote host.","This plugin attempts to determine the type and the version of the
+  remote web server.","n/a","","The remote web server type is :
+
+NessusWWW"
+"10147","","","None","localhost","tcp","8834","Nessus Server Detection","A Nessus daemon is listening on the remote port.","A Nessus daemon is listening on the remote port.Note: This plugin only attempts to log in to the remote device to detect the version, if valid Nessus credentials are configured.","Ensure that the remote Nessus installation has been authorized.","https://www.tenable.com/products/nessus/nessus-professional","
+  URL          : https://localhost:8834/
+  Version      : unknown
+  License Type : Nessus Professional
+"
+"10150","","","None","localhost","tcp","445","Windows NetBIOS / SMB Remote Host Information Disclosure","It was possible to obtain the network name of the remote host.","The remote host is listening on UDP port 137 or TCP port 445, and
+replies to NetBIOS nbtscan or SMB requests.
+
+Note that this plugin gathers information to be used in other plugins,
+but does not itself generate a report.","n/a","","The following 2 NetBIOS names have been gathered :
+
+ SAINT-LT         = Computer name
+ SAINT-LT         = Workgroup / Domain name
+"
+"10386","","","None","localhost","tcp","3000","Web Server No 404 Error Code Check","The remote web server does not return 404 error codes.","The remote web server is configured such that it does not return '404
+Not Found' error codes when a nonexistent file is requested, perhaps
+returning instead a site map, search page or authentication page.
+
+Nessus has enabled some counter measures for this.  However, they
+might be insufficient.  If a great number of security holes are
+produced for this port, they might not all be accurate.","n/a","","
+
+CGI scanning will be disabled for this host because the host responds
+to requests for non-existent URLs with HTTP code 302
+rather than 404. The requested URL was : 
+
+    http://localhost:3000/ThSjw3AB9DEK.html
+"
+"10386","","","None","localhost","tcp","49682","Web Server No 404 Error Code Check","The remote web server does not return 404 error codes.","The remote web server is configured such that it does not return '404
+Not Found' error codes when a nonexistent file is requested, perhaps
+returning instead a site map, search page or authentication page.
+
+Nessus has enabled some counter measures for this.  However, they
+might be insufficient.  If a great number of security holes are
+produced for this port, they might not all be accurate.","n/a","","The following title tag will be used :
+Fing Device Recognition"
+"10662","","","None","localhost","tcp","3000","Web mirroring","Nessus can crawl the remote website.","This plugin makes a mirror of the remote website(s) and extracts the
+list of CGIs that are used by the remote host. 
+
+It is suggested that you change the number of pages to mirror in the
+'Options' section of the client.","n/a","","
+Webmirror performed 13 queries in 5s (2.0600 queries per second)
+
+The following CGIs have been discovered :
+
+
++ CGI : /lua/login.lua
+  Methods : GET
+  Argument : reason
+   Value: wrong-credentials
+  Argument : referer
+   Value: localhost%3A3000%2Ffavicon.ico
+
+
++ CGI : /authorize.html
+  Methods : POST
+  Argument : _username
+  Argument : password
+  Argument : referer
+   Value: localhost:3000/favicon.ico
+  Argument : user
+"
+"10736","","","None","localhost","tcp","135","DCE Services Enumeration","A DCE/RPC service is running on the remote host.","By sending a Lookup request to the portmapper (TCP 135 or epmapper
+PIPE) it was possible to enumerate the Distributed Computing
+Environment (DCE) services running on the remote port. Using this
+information it is possible to connect and bind to each service by
+sending an RPC request to the remote port/pipe.","n/a","","
+The following DCERPC services are available locally :
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 51a227ae-825b-41f2-b4a9-1ac9557a1018, version 1.0
+Description : Unknown RPC service
+Annotation : Ngc Pop Key Service
+Type : Local RPC service
+Named pipe : samss lpc
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 51a227ae-825b-41f2-b4a9-1ac9557a1018, version 1.0
+Description : Unknown RPC service
+Annotation : Ngc Pop Key Service
+Type : Local RPC service
+Named pipe : SidKey Local End Point
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 51a227ae-825b-41f2-b4a9-1ac9557a1018, version 1.0
+Description : Unknown RPC service
+Annotation : Ngc Pop Key Service
+Type : Local RPC service
+Named pipe : protected_storage
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 51a227ae-825b-41f2-b4a9-1ac9557a1018, version 1.0
+Description : Unknown RPC service
+Annotation : Ngc Pop Key Service
+Type : Local RPC service
+Named pipe : lsasspirpc
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 51a227ae-825b-41f2-b4a9-1ac9557a1018, version 1.0
+Description : Unknown RPC service
+Annotation : Ngc Pop Key Service
+Type : Local RPC service
+Named pipe : lsapolicylookup
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 51a227ae-825b-41f2-b4a9-1ac9557a1018, version 1.0
+Description : Unknown RPC service
+Annotation : Ngc Pop Key Service
+Type : Local RPC service
+Named pipe : LSA_EAS_ENDPOINT
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 51a227ae-825b-41f2-b4a9-1ac9557a1018, version 1.0
+Description : Unknown RPC service
+Annotation : Ngc Pop Key Service
+Type : Local RPC service
+Named pipe : LSA_IDPEXT_ENDPOINT
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 51a227ae-825b-41f2-b4a9-1ac9557a1018, version 1.0
+Description : Unknown RPC service
+Annotation : Ngc Pop Key Service
+Type : Local RPC service
+Named pipe : lsacap
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 51a227ae-825b-41f2-b4a9-1ac9557a1018, version 1.0
+Description : Unknown RPC service
+Annotation : Ngc Pop Key Service
+Type : Local RPC service
+Named pipe : LSARPC_ENDPOINT
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 8eefa2e8-d033-4a08-a484-139c0b09371d, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : OLEE2C4BD13D3737A13A49510AA275E
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 8eefa2e8-d033-4a08-a484-139c0b09371d, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : GenericTelemetryAddin.c87f1081453f4e19b75e68272b889cba
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 64d1d045-f675-460b-8a94-570246b36dab, version 1.0
+Description : Unknown RPC service
+Annotation : CLIPSVC Default RPC Interface
+Type : Local RPC service
+Named pipe : ClipServiceTransportEndpoint-00001
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : be0d95ba-21a5-4a5f-a1f0-9ada84ac1144, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : LRPC-afd0bcb7586f7dc74a
+
+Object UUID : 6c637067-6569-746e-0000-000000000000
+UUID : c9ac6db5-82b7-4e55-ae8a-e464ed7b4277, version 1.0
+Description : Unknown RPC service
+Annotation : Impl friendly name
+Type : Local RPC service
+Named pipe : LRPC-343fd423107b513940
+
+Object UUID : 24d1f7c7-76af-4f28-9ccd-7f6cb6468601
+UUID : 2eb08e3e-639f-4fba-97b1-14f878961076, version 1.0
+Description : Unknown RPC service
+Annotation : Group Policy RPC Interface
+Type : Local RPC service
+Named pipe : LRPC-3bf3d41ce624e47437
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : ae2dc901-312d-41df-8b79-e835e63db874, version 1.0
+Description : Unknown RPC service
+Annotation : appxsvc
+Type : Local RPC service
+Named pipe : LRPC-7d172e33e3ef4e7f0b
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : ff9fd3c4-742e-45e0-91dd-2f5bc632a1df, version 1.0
+Description : Unknown RPC service
+Annotation : appxsvc
+Type : Local RPC service
+Named pipe : LRPC-7d172e33e3ef4e7f0b
+
+Object UUID : 8c7daf44-b6dc-11d1-9a4c-0020af6e7c57
+UUID : 8c7daf44-b6dc-11d1-9a4c-0020af6e7c57, version 1.0
+Description : Application Management service
+Windows process : svchost.exe
+Annotation : Group Policy RPC Interface
+Type : Local RPC service
+Named pipe : LRPC-45ca309a96d01264cc
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : e8748f69-a2a4-40df-9366-62dbeb696e26, version 0.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : LRPC-723a3a4cbe2c38de4a
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : c8ba73d2-3d55-429c-8e9a-c44f006f69fc, version 0.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : LRPC-723a3a4cbe2c38de4a
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 43890c94-bfd7-4655-ad6a-b4a68397cdcb, version 0.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : LRPC-723a3a4cbe2c38de4a
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 43890c94-bfd7-4655-ad6a-b4a68397cdcb, version 0.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : OLEE4F640586871100E9B50C18297ED
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 847c6e33-7372-4a11-9b86-f5a4af446dd8, version 0.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : OLE79B9AC74DF468D03506B81B967D5
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 847c6e33-7372-4a11-9b86-f5a4af446dd8, version 0.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : \RPC Control\{97657A1E-DA51-463D-A440-32E630C7680D}
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : bf4dc912-e52f-4904-8ebe-9317c1bdd497, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : OLE0D22F62E86F5C0E444E3E6EA2CD1
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : bf4dc912-e52f-4904-8ebe-9317c1bdd497, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : LRPC-6703cd1d1b071ceb65
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : e0290363-7e94-4ed4-abc2-2c867892c99f, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : OLE0A1E281B6680CAEB6984EEA568A2
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : e0290363-7e94-4ed4-abc2-2c867892c99f, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : LRPC-1d3b91c140ae9b7550
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 8eefa2e8-d033-4a08-a484-139c0b09371d, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : OLEACC253E3A38EEECD6D56715BFEF4
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 8eefa2e8-d033-4a08-a484-139c0b09371d, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : GenericMessagingAddin.9715a9a0be194a6794b7a83d9792d404
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 650a7e26-eab8-5533-ce43-9c1dfce11511, version 1.0
+Description : Unknown RPC service
+Annotation : Vpn APIs
+Type : Local RPC service
+Named pipe : RasmanLrpc
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 650a7e26-eab8-5533-ce43-9c1dfce11511, version 1.0
+Description : Unknown RPC service
+Annotation : Vpn APIs
+Type : Local RPC service
+Named pipe : VpnikeRpc
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 650a7e26-eab8-5533-ce43-9c1dfce11511, version 1.0
+Description : Unknown RPC service
+Annotation : Vpn APIs
+Type : Local RPC service
+Named pipe : LRPC-1b82f718d63b4f458b
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 2f5f6521-cb55-1059-b446-00df0bce31db, version 1.0
+Description : Telephony service
+Windows process : svchost.exe
+Annotation : Unimodem LRPC Endpoint
+Type : Local RPC service
+Named pipe : tapsrvlpc
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 2f5f6521-cb55-1059-b446-00df0bce31db, version 1.0
+Description : Telephony service
+Windows process : svchost.exe
+Annotation : Unimodem LRPC Endpoint
+Type : Local RPC service
+Named pipe : unimdmsvc
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 0a533b58-0ed9-4085-b6e8-95795e147972, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : OLE54EF65D00C8C083B2CF261A18C53
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 0a533b58-0ed9-4085-b6e8-95795e147972, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : LRPC-0fb626defadeb0efa0
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 5dea026d-f999-40b1-a234-2164fd086783, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : OLE54EF65D00C8C083B2CF261A18C53
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 5dea026d-f999-40b1-a234-2164fd086783, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : LRPC-0fb626defadeb0efa0
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 5dea026d-f999-40b1-a234-2164fd086783, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : LRPC-d0a34da8d0eb466048
+
+Object UUID : fccae962-4722-40c7-a46d-fe5153280723
+UUID : d09bdeb5-6171-4a34-bfe2-06fa82652568, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : OLE54EF65D00C8C083B2CF261A18C53
+
+Object UUID : fccae962-4722-40c7-a46d-fe5153280723
+UUID : d09bdeb5-6171-4a34-bfe2-06fa82652568, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : LRPC-0fb626defadeb0efa0
+
+Object UUID : fccae962-4722-40c7-a46d-fe5153280723
+UUID : d09bdeb5-6171-4a34-bfe2-06fa82652568, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : LRPC-d0a34da8d0eb466048
+
+Object UUID : fccae962-4722-40c7-a46d-fe5153280723
+UUID : d09bdeb5-6171-4a34-bfe2-06fa82652568, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : LRPC-58fa49a5c78dfe8f5f
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 2acb9d68-b434-4b3e-b966-e06b4b3a84cb, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : OLE54EF65D00C8C083B2CF261A18C53
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 2acb9d68-b434-4b3e-b966-e06b4b3a84cb, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : LRPC-0fb626defadeb0efa0
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 2acb9d68-b434-4b3e-b966-e06b4b3a84cb, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : LRPC-d0a34da8d0eb466048
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 2acb9d68-b434-4b3e-b966-e06b4b3a84cb, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : LRPC-58fa49a5c78dfe8f5f
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 2acb9d68-b434-4b3e-b966-e06b4b3a84cb, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : LRPC-67832cb077bf70bc78
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 8eefa2e8-d033-4a08-a484-139c0b09371d, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : OLE5C6F3CC568AF410FC3EAD6774C7D
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 8eefa2e8-d033-4a08-a484-139c0b09371d, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : VantageCoreAddin.0dcc80391063444a9d1fcc3d25577e21
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : af8abfc6-2132-4870-bf8d-bca541ffcf0b, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : OLE4BD2291457F1BB43B5A2C8C35937
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : af8abfc6-2132-4870-bf8d-bca541ffcf0b, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : BaseModuleRpcEndpoint_0
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 6ddfc7d1-7fca-44eb-a279-e9988f4db32b, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : LRPC-71cacb482d9f137262
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : a4b8d482-80ce-40d6-934d-b22a01a44fe7, version 1.0
+Description : Unknown RPC service
+Annotation : LicenseManager
+Type : Local RPC service
+Named pipe : LicenseServiceEndpoint
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 0497b57d-2e66-424f-a0c6-157cd5d41700, version 1.0
+Description : Unknown RPC service
+Annotation : AppInfo
+Type : Local RPC service
+Named pipe : LRPC-ff54d42567765ea698
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 201ef99a-7fa0-444c-9399-19ba84f12a1a, version 1.0
+Description : Unknown RPC service
+Annotation : AppInfo
+Type : Local RPC service
+Named pipe : LRPC-ff54d42567765ea698
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 5f54ce7d-5b79-4175-8584-cb65313a0e98, version 1.0
+Description : Unknown RPC service
+Annotation : AppInfo
+Type : Local RPC service
+Named pipe : LRPC-ff54d42567765ea698
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : fd7a0523-dc70-43dd-9b2e-9c5ed48225b1, version 1.0
+Description : Unknown RPC service
+Annotation : AppInfo
+Type : Local RPC service
+Named pipe : LRPC-ff54d42567765ea698
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 58e604e8-9adb-4d2e-a464-3b0683fb1480, version 1.0
+Description : Unknown RPC service
+Annotation : AppInfo
+Type : Local RPC service
+Named pipe : LRPC-ff54d42567765ea698
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 0f738e20-73c0-4ca8-aa6a-8dfef545fea8, version 1.0
+Description : Unknown RPC service
+Annotation : AppInfo
+Type : Local RPC service
+Named pipe : LRPC-ff54d42567765ea698
+
+Object UUID : 00000001-0000-0000-0000-000000000000
+UUID : 8ec21e98-b5ce-4916-a3d6-449fa428a007, version 0.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : OLE5715DBC08FED6629B026601AE432
+
+Object UUID : 00000001-0000-0000-0000-000000000000
+UUID : 8ec21e98-b5ce-4916-a3d6-449fa428a007, version 0.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : LRPC-2d9a666f70372dfc13
+
+Object UUID : 00000001-0000-0000-0000-000000000000
+UUID : 0fc77b1a-95d8-4a2e-a0c0-cff54237462b, version 0.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : OLE5715DBC08FED6629B026601AE432
+
+Object UUID : 00000001-0000-0000-0000-000000000000
+UUID : 0fc77b1a-95d8-4a2e-a0c0-cff54237462b, version 0.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : LRPC-2d9a666f70372dfc13
+
+Object UUID : 00000001-0000-0000-0000-000000000000
+UUID : b1ef227e-dfa5-421e-82bb-67a6a129c496, version 0.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : OLE5715DBC08FED6629B026601AE432
+
+Object UUID : 00000001-0000-0000-0000-000000000000
+UUID : b1ef227e-dfa5-421e-82bb-67a6a129c496, version 0.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : LRPC-2d9a666f70372dfc13
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 06bba54a-be05-49f9-b0a0-30f790261023, version 1.0
+Description : Unknown RPC service
+Annotation : Security Center
+Type : Local RPC service
+Named pipe : OLE2FBC506201C6E3B0F6400A946DDC
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 06bba54a-be05-49f9-b0a0-30f790261023, version 1.0
+Description : Unknown RPC service
+Annotation : Security Center
+Type : Local RPC service
+Named pipe : LRPC-444091528b11ec0ecd
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 44d1520b-6133-41f0-8a66-d37305ecc357, version 0.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : LRPC-64d230e085e550af8d
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 28942101-43df-4eb7-b1dd-2c0c0ebf99c0, version 0.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : LRPC-64d230e085e550af8d
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 0767a036-0d22-48aa-ba69-b619480f38cb, version 1.0
+Description : Unknown RPC service
+Annotation : PcaSvc
+Type : Local RPC service
+Named pipe : LRPC-a65fc7e314c803883a
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : b04d3c44-f014-4530-88f3-ee7daa3e69b9, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : LRPC-87357910010ae2b30f
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : a3bae3f7-bf97-49fb-b48d-2a5e8657b436, version 0.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : OLE5752FECE65934F882A3417A5FDBC
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : a3bae3f7-bf97-49fb-b48d-2a5e8657b436, version 0.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : LRPC-5289890b65e3cd2fc8
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 8be456ec-9244-4d10-88e8-1ddf1baa9ade, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : LRPC-b5e3f22a587f4d7335
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 68227ae7-9a32-45b0-8472-bf9619965838, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : LRPC-b5e3f22a587f4d7335
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 3573e5f2-cfe7-4a79-845f-fe7c68823738, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : LRPC-b5e3f22a587f4d7335
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : f26e2372-d601-44f0-84b8-2591d2af2f82, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : LRPC-b5e3f22a587f4d7335
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 26268c86-e770-433e-86ef-5f3ba6731fba, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : OLE9BD05C52975A5FA2A0C698479F0F
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 26268c86-e770-433e-86ef-5f3ba6731fba, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : LRPC-f5226b9347f8c42243
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : c503f532-443a-4c69-8300-ccd1fbdb3839, version 2.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : OLE4F9306B63AA9E0E808F5DEC999C1
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : c503f532-443a-4c69-8300-ccd1fbdb3839, version 2.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : LRPC-309eee43a7601d6e12
+
+Object UUID : ccb8aa07-7225-4ea0-8501-4b3c1b1acd43
+UUID : d09bdeb5-6171-4a34-bfe2-06fa82652568, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : OLE638BD1C383390EA8B3D32B211712
+
+Object UUID : ccb8aa07-7225-4ea0-8501-4b3c1b1acd43
+UUID : d09bdeb5-6171-4a34-bfe2-06fa82652568, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : LRPC-716e680b8bd9b8cefd
+
+Object UUID : 582a47b2-bcd8-4d3c-8acb-fe09d5bd6eec
+UUID : d09bdeb5-6171-4a34-bfe2-06fa82652568, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : OLE638BD1C383390EA8B3D32B211712
+
+Object UUID : 582a47b2-bcd8-4d3c-8acb-fe09d5bd6eec
+UUID : d09bdeb5-6171-4a34-bfe2-06fa82652568, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : LRPC-716e680b8bd9b8cefd
+
+Object UUID : 5f70d458-6377-4093-8641-ce6d0b5b04e2
+UUID : 98e96949-bc59-47f1-92d1-8c25b46f85c7, version 1.0
+Description : Unknown RPC service
+Annotation : IhvExtRpcServer
+Type : Local RPC service
+Named pipe : LRPC-5366345bef7e7fa397
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : a723bb12-9833-4601-96e7-f179e7e2bfc8, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : LRPC-5366345bef7e7fa397
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : a723bb12-9833-4601-96e7-f179e7e2bfc8, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : IntelIhvRpcEndpoint
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : a43d8301-ff37-4459-b404-e91b0aab1704, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : OLED99EC328007CA50428E3448F9F75
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : f2890408-09d5-4b6a-bf79-1f7c0a1d8c32, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : OLED99EC328007CA50428E3448F9F75
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 864542e5-38c3-47be-971c-274a058dc6dc, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : OLED99EC328007CA50428E3448F9F75
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : e591416a-7a95-4314-93c6-de93085d2595, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : OLED99EC328007CA50428E3448F9F75
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : c27f3c08-92ba-478c-b446-b419c4cef0e2, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : LRPC-bbda5b4b1b39cf2159
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 10d20e7a-2530-494a-ac01-b8dd04480ad2, version 1.0
+Description : Unknown RPC service
+Annotation : camsvc
+Type : Local RPC service
+Named pipe : OLE081F89E45D93FD48DA8EC3816A9E
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 10d20e7a-2530-494a-ac01-b8dd04480ad2, version 1.0
+Description : Unknown RPC service
+Annotation : camsvc
+Type : Local RPC service
+Named pipe : LRPC-29afc54feaddf7a9f4
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 49461cac-a1e3-42b7-9328-972783b9391e, version 1.0
+Description : Unknown RPC service
+Annotation : camsvc
+Type : Local RPC service
+Named pipe : OLE081F89E45D93FD48DA8EC3816A9E
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 49461cac-a1e3-42b7-9328-972783b9391e, version 1.0
+Description : Unknown RPC service
+Annotation : camsvc
+Type : Local RPC service
+Named pipe : LRPC-29afc54feaddf7a9f4
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 4b112204-0e19-11d3-b42b-0000f81feb9f, version 1.0
+Description : SSDP service
+Windows process : unknow
+Type : Local RPC service
+Named pipe : LRPC-72cb4ee21b35083b53
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 7df1ceae-de4e-4e6f-ab14-49636e7c2052, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : LRPC-243681f5f37ab3f603
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : d4051bde-9cdd-4910-b393-4aa85ec3c482, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : OLE489ACC25F07FE36D7A9BE7FCD3B8
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : d4051bde-9cdd-4910-b393-4aa85ec3c482, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : LRPC-acb803691d74315675
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 4c9dbf19-d39e-4bb9-90ee-8f7179b20283, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : OLE489ACC25F07FE36D7A9BE7FCD3B8
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 4c9dbf19-d39e-4bb9-90ee-8f7179b20283, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : LRPC-acb803691d74315675
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : fd8be72b-a9cd-4b2c-a9ca-4ded242fbe4d, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : OLE489ACC25F07FE36D7A9BE7FCD3B8
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : fd8be72b-a9cd-4b2c-a9ca-4ded242fbe4d, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : LRPC-acb803691d74315675
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 95095ec8-32ea-4eb0-a3e2-041f97b36168, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : OLE489ACC25F07FE36D7A9BE7FCD3B8
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 95095ec8-32ea-4eb0-a3e2-041f97b36168, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : LRPC-acb803691d74315675
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : e38f5360-8572-473e-b696-1b46873beeab, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : OLE489ACC25F07FE36D7A9BE7FCD3B8
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : e38f5360-8572-473e-b696-1b46873beeab, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : LRPC-acb803691d74315675
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : d22895ef-aff4-42c5-a5b2-b14466d34ab4, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : OLE489ACC25F07FE36D7A9BE7FCD3B8
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : d22895ef-aff4-42c5-a5b2-b14466d34ab4, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : LRPC-acb803691d74315675
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 98cd761e-e77d-41c8-a3c0-0fb756d90ec2, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : OLE489ACC25F07FE36D7A9BE7FCD3B8
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 98cd761e-e77d-41c8-a3c0-0fb756d90ec2, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : LRPC-acb803691d74315675
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 1d45e083-478f-437c-9618-3594ced8c235, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : OLE489ACC25F07FE36D7A9BE7FCD3B8
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 1d45e083-478f-437c-9618-3594ced8c235, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : LRPC-acb803691d74315675
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 01ceb31c-6da7-44f8-b93b-a390db4f0d97, version 1.0
+Description : Unknown RPC service
+Type : Local RPC service
+Named pipe : LRPC-ba11b88f33c71f201d
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 25952c5d-7976-4aa1-a3cb-c35f7ae79d1b, version 1.0
+Description : Unknown RPC service
+Annotation : Wireless Diagnostics
+Type : Local RPC service
+Named pipe : OLECE77496C66E5444A344210C8216A
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 25952c5d-7976-4aa1-a3cb-c35f7ae79d1b, version 1.0
+Description : Unknown RPC service
+Annotation : Wireless Diagnostics
+Type : Local RPC service
+Named pipe : LRPC-19098d9d272cf9adc6
+
+Object UUID : 6e616c77-7673-0063-0000-000000000000
+UUID : c9ac6db5-82b7-4e55-ae8a-e464ed7b4277, version 1.0
+Description : Unknown RPC service
+Annotation : Impl friendly name
+Type : Local RPC service
+Named pipe : OLECE77496C66E5444A344210C8216A
+
+Object UUID : 6e616c77-7673-0063-0000-000000000000
+UUID : c9ac6db5-82b7-4e55-ae8a-e464ed7b4277, version 1.0
+Description : Unknown RPC service
+Annotation : Impl friendly name
+Type : Local RPC service
+Named pipe : LRPC-19098d9d272cf9adc6
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 266f33b4-c7c1-4bd1-8f52-ddb8f2214ea9, version 1.0
+Description : Unknown RPC service
+Annotation : Wlan Service
+Type : Local RPC service
+Named pipe : OLECE77496C66E5444A344210C8216A
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 266f33b4-c7c1-4bd1-8f52-ddb8f2214ea9, version 1.0
+Description : Unknown RPC service
+Annotation : Wlan Service
+Type : Local RPC service
+Named pipe : LRPC-19098d9d272cf9adc6
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 266f33b4-c7c1-4bd1-8f52-ddb8f2214ea9, version 1.0
+Description : Unknown RPC service
+Annotation : Wlan Service
+Type : Local RPC service
+Named pipe : LRPC-febc7deb9f4087e8de
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 266f33b4-c7c1-4bd1-8f52-ddb8f2214eb0, version 1.0
+Description : Unknown RPC service
+Annotation : Wlan Service LowPriv
+Type : Local RPC service
+Named pipe : OLECE77496C66E5444A344210C8216A
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 266f33b4-c7c1-4bd1-8f52-ddb8f2214eb0, version 1.0
+Description : Unknown RPC service
+Annotation : Wlan Service LowPriv
+Type : Local RPC service
+Named pipe : LRPC-19098d9d272cf9adc6
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 266f33b4-c7c1-4bd1-8f52-ddb8f2214eb0, version 1.0
+Description : Unknown RPC service
+Annotation : Wlan Service LowPriv
+Type : Local RPC service
+Named pipe : LRPC-febc7deb9f4087e8de
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : af7fead8-c34a-461f-8894-6d6f0e5eddcd, version 1.0
+Description : Unknown RPC service
+Annotation : WiFiUser Server
+Type : Local RPC service
+Named pipe : OLECE77496C66E5444A344210C8216A
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : af7fead8-c34a-461f-8894-6d6f0e5eddcd, version 1.0
+Description : Unknown RPC service
+Annotation : WiFiUser Server
+Type : Local RPC service
+Named pipe : LRPC-19098d9d272cf9adc6
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : af7fead8-c34a-461f-8894-6d6f0e5eddcd, version 1.0
+Description : Unknown RPC service
+Annotation : WiFiUser Server
+Type : Local RPC service
+Named pipe : LRPC-febc7deb9f4087e8de
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : af7fead8-c34a-461f-8894-6d6f0e5eddcd, version 1.0
+Description : Unknown RPC service
+Annotation : WiFiUser Server
+Type : Local RPC service
+Named pipe : LRPC-91a8e6d0e88f6c0148
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : c3f42c6e-d4cc-4e5a-938b-9c5e8a5d8c2e, version 1.0
+Description : Unknown RPC service
+Annotation : IhvExtRpcServer
+Type : Local RPC service
+Named pipe : OLECE77496C66E5444A344210C8216A
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : c3f42c6e-d4cc-4e5a-938b-9c5e8a5d8c2e, version 1.0
+Description : Unknown RPC service
+Annotation : IhvExtRpcServer
+Type : Local RPC service
+Named pipe : LRPC-19098d9d272cf9adc6
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : c3f42c6e-d4cc-4e5a-938b-9c5e8a5d8c2e, version 1.0
+Description : Unknown RPC service
+Annotation : IhvExtRpcServer
+Type : Local RPC service
+Named pipe : LRPC-febc7deb9f4087e8de
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : c3f42c6e-d4cc-4e5a-938b-9c5e8a5d8c2e, version 1.0
+Description : Unknown RPC service
+Annotation : IhvExtRpcServer
+Type : Local RPC service
+Named pipe : LRPC-91a8e6d0e88f6c0148
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 78dcce84-7f13-4139-b8cd-ef222aa0408b, version 1.0
+Descript"
+"10736","","","None","localhost","tcp","445","DCE Services Enumeration","A DCE/RPC service is running on the remote host.","By sending a Lookup request to the portmapper (TCP 135 or epmapper
+PIPE) it was possible to enumerate the Distributed Computing
+Environment (DCE) services running on the remote port. Using this
+information it is possible to connect and bind to each service by
+sending an RPC request to the remote port/pipe.","n/a","","
+The following DCERPC services are available remotely :
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 338cd001-2244-31f1-aaaa-900038001003, version 1.0
+Description : Remote Registry
+Windows process : svchost.exe
+Annotation : RemoteRegistry Interface
+Type : Remote RPC service
+Named pipe : \PIPE\winreg
+Netbios name : \\SAINT-LT
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : da5a86c5-12c2-4943-ab30-7f74a813d853, version 1.0
+Description : Unknown RPC service
+Annotation : RemoteRegistry Perflib Interface
+Type : Remote RPC service
+Named pipe : \PIPE\winreg
+Netbios name : \\SAINT-LT
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 650a7e26-eab8-5533-ce43-9c1dfce11511, version 1.0
+Description : Unknown RPC service
+Annotation : Vpn APIs
+Type : Remote RPC service
+Named pipe : \PIPE\ROUTER
+Netbios name : \\SAINT-LT
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 2f5f6521-cb55-1059-b446-00df0bce31db, version 1.0
+Description : Telephony service
+Windows process : svchost.exe
+Annotation : Unimodem LRPC Endpoint
+Type : Remote RPC service
+Named pipe : \pipe\tapsrv
+Netbios name : \\SAINT-LT
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 7f1343fe-50a9-4927-a778-0c5859517bac, version 1.0
+Description : Unknown RPC service
+Annotation : DfsDs service
+Type : Remote RPC service
+Named pipe : \PIPE\wkssvc
+Netbios name : \\SAINT-LT
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : f6beaff7-1e19-4fbb-9f8f-b89e2018337c, version 1.0
+Description : Unknown RPC service
+Annotation : Windows Event Log
+Type : Remote RPC service
+Named pipe : \pipe\eventlog
+Netbios name : \\SAINT-LT
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 1ff70682-0a51-30e8-076d-740be8cee98b, version 1.0
+Description : Scheduler Service
+Windows process : svchost.exe
+Type : Remote RPC service
+Named pipe : \PIPE\atsvc
+Netbios name : \\SAINT-LT
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 378e52b0-c0a9-11cf-822d-00aa0051e40f, version 1.0
+Description : Scheduler Service
+Windows process : svchost.exe
+Type : Remote RPC service
+Named pipe : \PIPE\atsvc
+Netbios name : \\SAINT-LT
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 33d84484-3626-47ee-8c6f-e7e98b113be1, version 2.0
+Description : Unknown RPC service
+Type : Remote RPC service
+Named pipe : \PIPE\atsvc
+Netbios name : \\SAINT-LT
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 86d35949-83c9-4044-b424-db363231fd0c, version 1.0
+Description : Unknown RPC service
+Type : Remote RPC service
+Named pipe : \PIPE\atsvc
+Netbios name : \\SAINT-LT
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 3a9ef155-691d-4449-8d05-09ad57031823, version 1.0
+Description : Unknown RPC service
+Type : Remote RPC service
+Named pipe : \PIPE\atsvc
+Netbios name : \\SAINT-LT
+
+Object UUID : b08669ee-8cb5-43a5-a017-84fe00000000
+UUID : 76f226c3-ec14-4325-8a99-6a46348418af, version 1.0
+Description : Unknown RPC service
+Type : Remote RPC service
+Named pipe : \PIPE\InitShutdown
+Netbios name : \\SAINT-LT
+
+Object UUID : 765294ba-60bc-48b8-92e9-89fd77769d91
+UUID : d95afe70-a6d5-4259-822e-2c84da1ddb0d, version 1.0
+Description : Unknown RPC service
+Type : Remote RPC service
+Named pipe : \PIPE\InitShutdown
+Netbios name : \\SAINT-LT
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 12345778-1234-abcd-ef00-0123456789ac, version 1.0
+Description : Security Account Manager
+Windows process : lsass.exe
+Type : Remote RPC service
+Named pipe : \pipe\lsass
+Netbios name : \\SAINT-LT
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : b25a52bf-e5dd-4f4a-aea6-8ca7272a0e86, version 2.0
+Description : Unknown RPC service
+Annotation : KeyIso
+Type : Remote RPC service
+Named pipe : \pipe\lsass
+Netbios name : \\SAINT-LT
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 8fb74744-b2ff-4c00-be0d-9ef9a191fe1b, version 1.0
+Description : Unknown RPC service
+Annotation : Ngc Pop Key Service
+Type : Remote RPC service
+Named pipe : \pipe\lsass
+Netbios name : \\SAINT-LT
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 51a227ae-825b-41f2-b4a9-1ac9557a1018, version 1.0
+Description : Unknown RPC service
+Annotation : Ngc Pop Key Service
+Type : Remote RPC service
+Named pipe : \pipe\lsass
+Netbios name : \\SAINT-LT
+
+"
+"10736","","","None","localhost","tcp","49664","DCE Services Enumeration","A DCE/RPC service is running on the remote host.","By sending a Lookup request to the portmapper (TCP 135 or epmapper
+PIPE) it was possible to enumerate the Distributed Computing
+Environment (DCE) services running on the remote port. Using this
+information it is possible to connect and bind to each service by
+sending an RPC request to the remote port/pipe.","n/a","","
+The following DCERPC services are available on TCP port 49664 :
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 51a227ae-825b-41f2-b4a9-1ac9557a1018, version 1.0
+Description : Unknown RPC service
+Annotation : Ngc Pop Key Service
+Type : Remote RPC service
+TCP Port : 49664
+IP : 127.0.0.1
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 12345778-1234-abcd-ef00-0123456789ac, version 1.0
+Description : Security Account Manager
+Windows process : lsass.exe
+Type : Remote RPC service
+TCP Port : 49664
+IP : 127.0.0.1
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : b25a52bf-e5dd-4f4a-aea6-8ca7272a0e86, version 2.0
+Description : Unknown RPC service
+Annotation : KeyIso
+Type : Remote RPC service
+TCP Port : 49664
+IP : 127.0.0.1
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 8fb74744-b2ff-4c00-be0d-9ef9a191fe1b, version 1.0
+Description : Unknown RPC service
+Annotation : Ngc Pop Key Service
+Type : Remote RPC service
+TCP Port : 49664
+IP : 127.0.0.1
+
+"
+"10736","","","None","localhost","tcp","49665","DCE Services Enumeration","A DCE/RPC service is running on the remote host.","By sending a Lookup request to the portmapper (TCP 135 or epmapper
+PIPE) it was possible to enumerate the Distributed Computing
+Environment (DCE) services running on the remote port. Using this
+information it is possible to connect and bind to each service by
+sending an RPC request to the remote port/pipe.","n/a","","
+The following DCERPC services are available on TCP port 49665 :
+
+Object UUID : 765294ba-60bc-48b8-92e9-89fd77769d91
+UUID : d95afe70-a6d5-4259-822e-2c84da1ddb0d, version 1.0
+Description : Unknown RPC service
+Type : Remote RPC service
+TCP Port : 49665
+IP : 127.0.0.1
+
+"
+"10736","","","None","localhost","tcp","49666","DCE Services Enumeration","A DCE/RPC service is running on the remote host.","By sending a Lookup request to the portmapper (TCP 135 or epmapper
+PIPE) it was possible to enumerate the Distributed Computing
+Environment (DCE) services running on the remote port. Using this
+information it is possible to connect and bind to each service by
+sending an RPC request to the remote port/pipe.","n/a","","
+The following DCERPC services are available on TCP port 49666 :
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 86d35949-83c9-4044-b424-db363231fd0c, version 1.0
+Description : Unknown RPC service
+Type : Remote RPC service
+TCP Port : 49666
+IP : 127.0.0.1
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 3a9ef155-691d-4449-8d05-09ad57031823, version 1.0
+Description : Unknown RPC service
+Type : Remote RPC service
+TCP Port : 49666
+IP : 127.0.0.1
+
+"
+"10736","","","None","localhost","tcp","49667","DCE Services Enumeration","A DCE/RPC service is running on the remote host.","By sending a Lookup request to the portmapper (TCP 135 or epmapper
+PIPE) it was possible to enumerate the Distributed Computing
+Environment (DCE) services running on the remote port. Using this
+information it is possible to connect and bind to each service by
+sending an RPC request to the remote port/pipe.","n/a","","
+The following DCERPC services are available on TCP port 49667 :
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : f6beaff7-1e19-4fbb-9f8f-b89e2018337c, version 1.0
+Description : Unknown RPC service
+Annotation : Windows Event Log
+Type : Remote RPC service
+TCP Port : 49667
+IP : 127.0.0.1
+
+"
+"10736","","","None","localhost","tcp","49668","DCE Services Enumeration","A DCE/RPC service is running on the remote host.","By sending a Lookup request to the portmapper (TCP 135 or epmapper
+PIPE) it was possible to enumerate the Distributed Computing
+Environment (DCE) services running on the remote port. Using this
+information it is possible to connect and bind to each service by
+sending an RPC request to the remote port/pipe.","n/a","","
+The following DCERPC services are available on TCP port 49668 :
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 12345678-1234-abcd-ef00-0123456789ab, version 1.0
+Description : IPsec Services (Windows XP & 2003)
+Windows process : lsass.exe
+Type : Remote RPC service
+TCP Port : 49668
+IP : 127.0.0.1
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 0b6edbfa-4a24-4fc6-8a23-942b1eca65d1, version 1.0
+Description : Unknown RPC service
+Type : Remote RPC service
+TCP Port : 49668
+IP : 127.0.0.1
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : ae33069b-a2a8-46ee-a235-ddfd339be281, version 1.0
+Description : Unknown RPC service
+Type : Remote RPC service
+TCP Port : 49668
+IP : 127.0.0.1
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 4a452661-8290-4b36-8fbe-7f4093a94978, version 1.0
+Description : Unknown RPC service
+Type : Remote RPC service
+TCP Port : 49668
+IP : 127.0.0.1
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 76f03f96-cdfd-44fc-a22c-64950a001209, version 1.0
+Description : Unknown RPC service
+Type : Remote RPC service
+TCP Port : 49668
+IP : 127.0.0.1
+
+"
+"10736","","","None","localhost","tcp","49679","DCE Services Enumeration","A DCE/RPC service is running on the remote host.","By sending a Lookup request to the portmapper (TCP 135 or epmapper
+PIPE) it was possible to enumerate the Distributed Computing
+Environment (DCE) services running on the remote port. Using this
+information it is possible to connect and bind to each service by
+sending an RPC request to the remote port/pipe.","n/a","","
+The following DCERPC services are available on TCP port 49679 :
+
+Object UUID : 00000000-0000-0000-0000-000000000000
+UUID : 367abb81-9844-35f1-ad32-98f038001003, version 2.0
+Description : Service Control Manager
+Windows process : svchost.exe
+Type : Remote RPC service
+TCP Port : 49679
+IP : 127.0.0.1
+
+"
+"10785","","","None","localhost","tcp","445","Microsoft Windows SMB NativeLanManager Remote System Information Disclosure","It was possible to obtain information about the remote operating
+system.","Nessus was able to obtain the remote operating system name and version
+(Windows and/or Samba) by sending an authentication request to port
+139 or 445. Note that this plugin requires SMB to be enabled on the
+host.","n/a","","Nessus was able to obtain the following information about the host, by 
+parsing the SMB2 Protocol's NTLM SSP message:
+
+	Target Name: SAINT-LT
+	NetBIOS Domain Name: SAINT-LT
+	NetBIOS Computer Name: SAINT-LT
+	DNS Domain Name: SAINT-LT
+	DNS Computer Name: SAINT-LT
+	DNS Tree Name: unknown
+	Product Version: 10.0.26100
+"
+"11011","","","None","localhost","tcp","445","Microsoft Windows SMB Service Detection","A file / print sharing service is listening on the remote host.","The remote service understands the CIFS (Common Internet File System)
+or Server Message Block (SMB) protocol, used to provide shared access
+to files, printers, etc between nodes on a network.","n/a","","
+A CIFS server is running on this port.
+"
+"11032","","","None","localhost","tcp","8834","Web Server Directory Enumeration","It is possible to enumerate directories on the web server.","This plugin attempts to determine the presence of various common
+directories on the remote web server.  By sending a request for a
+directory, the web server response code indicates if it is a valid
+directory or not.","n/a","http://projects.webappsec.org/w/page/13246953/Predictable%20Resource%20Location","
+
+The following directories require authentication:
+/session, /events"
+"11936","","","None","localhost","tcp","0","OS Identification","It is possible to guess the remote operating system.","Using a combination of remote probes (e.g., TCP/IP, SMB, HTTP, NTP,
+SNMP, etc.), it is possible to guess the name of the remote operating
+system in use. It is also possible sometimes to guess the version of
+the operating system.","n/a","","
+Remote operating system : Microsoft Windows
+Confidence level : 70
+Method : HTTP
+
+ 
+The remote host is running Microsoft Windows"
+"12053","","","None","localhost","tcp","0","Host Fully Qualified Domain Name (FQDN) Resolution","It was possible to resolve the name of the remote host.","Nessus was able to resolve the fully qualified domain name (FQDN) of
+the remote host.","n/a","","
+127.0.0.1 resolves as localhost.
+"
+"14272","","","None","localhost","tcp","135","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 135/tcp was found to be open"
+"14272","","","None","localhost","tcp","445","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 445/tcp was found to be open"
+"14272","","","None","localhost","tcp","2179","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 2179/tcp was found to be open"
+"14272","","","None","localhost","tcp","3000","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 3000/tcp was found to be open"
+"14272","","","None","localhost","tcp","5040","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 5040/tcp was found to be open"
+"14272","","","None","localhost","tcp","5357","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 5357/tcp was found to be open"
+"14272","","","None","localhost","tcp","6379","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 6379/tcp was found to be open"
+"14272","","","None","localhost","tcp","8834","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 8834/tcp was found to be open"
+"14272","","","None","localhost","tcp","49664","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 49664/tcp was found to be open"
+"14272","","","None","localhost","tcp","49665","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 49665/tcp was found to be open"
+"14272","","","None","localhost","tcp","49666","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 49666/tcp was found to be open"
+"14272","","","None","localhost","tcp","49667","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 49667/tcp was found to be open"
+"14272","","","None","localhost","tcp","49668","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 49668/tcp was found to be open"
+"14272","","","None","localhost","tcp","49679","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 49679/tcp was found to be open"
+"14272","","","None","localhost","tcp","49682","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 49682/tcp was found to be open"
+"14272","","","None","localhost","udp","53","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 53/udp was found to be open"
+"14272","","","None","localhost","udp","67","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 67/udp was found to be open"
+"14272","","","None","localhost","udp","68","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 68/udp was found to be open"
+"14272","","","None","localhost","udp","137","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 137/udp was found to be open"
+"14272","","","None","localhost","udp","138","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 138/udp was found to be open"
+"14272","","","None","localhost","udp","1900","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 1900/udp was found to be open"
+"14272","","","None","localhost","udp","2177","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 2177/udp was found to be open"
+"14272","","","None","localhost","udp","3702","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 3702/udp was found to be open"
+"14272","","","None","localhost","udp","5050","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 5050/udp was found to be open"
+"14272","","","None","localhost","udp","5353","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 5353/udp was found to be open"
+"14272","","","None","localhost","udp","5355","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 5355/udp was found to be open"
+"14272","","","None","localhost","udp","49696","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 49696/udp was found to be open"
+"14272","","","None","localhost","udp","49697","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 49697/udp was found to be open"
+"14272","","","None","localhost","udp","50087","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 50087/udp was found to be open"
+"14272","","","None","localhost","udp","50088","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 50088/udp was found to be open"
+"14272","","","None","localhost","udp","50239","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 50239/udp was found to be open"
+"14272","","","None","localhost","udp","50240","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 50240/udp was found to be open"
+"14272","","","None","localhost","udp","50242","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 50242/udp was found to be open"
+"14272","","","None","localhost","udp","50243","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 50243/udp was found to be open"
+"14272","","","None","localhost","udp","50244","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 50244/udp was found to be open"
+"14272","","","None","localhost","udp","50246","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 50246/udp was found to be open"
+"14272","","","None","localhost","udp","51384","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 51384/udp was found to be open"
+"14272","","","None","localhost","udp","53453","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 53453/udp was found to be open"
+"14272","","","None","localhost","udp","57359","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 57359/udp was found to be open"
+"14272","","","None","localhost","udp","59775","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 59775/udp was found to be open"
+"14272","","","None","localhost","udp","61075","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 61075/udp was found to be open"
+"14272","","","None","localhost","udp","61636","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 61636/udp was found to be open"
+"14272","","","None","localhost","udp","61637","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 61637/udp was found to be open"
+"14272","","","None","localhost","udp","62805","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 62805/udp was found to be open"
+"14272","","","None","localhost","udp","62869","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 62869/udp was found to be open"
+"14272","","","None","localhost","udp","62870","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 62870/udp was found to be open"
+"14272","","","None","localhost","udp","62871","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 62871/udp was found to be open"
+"14272","","","None","localhost","udp","64766","Netstat Portscanner (SSH)","Remote open ports can be enumerated via SSH.","Nessus was able to run 'netstat' on the remote host to enumerate the
+open ports. If 'netstat' is not available, the plugin will attempt to use 'ss'.
+
+See the section 'plugins options' about configuring this plugin.
+
+Note: This plugin runs on Windows using netstat.exe if the target is localhost (scanner scanning itself) or a Windows host authenticated via SSH with the ability to run netstat.exe.","n/a","https://en.wikipedia.org/wiki/Netstat","Port 64766/udp was found to be open"
+"17975","","","None","localhost","tcp","6379","Service Detection (GET request)","The remote service could be identified.","It was possible to identify the remote service by its banner or by
+looking at the error message it sends when it receives an HTTP
+request.","n/a","","The remote service appears to be a Redis server, an open source,
+persistent key-value data store."
+"19506","","","None","localhost","tcp","0","Nessus Scan Information","This plugin displays information about the Nessus scan.","This plugin displays, for each tested host, information about the
+scan itself :
+
+  - The version of the plugin set.
+  - The type of scanner (Nessus or Nessus Home).
+  - The version of the Nessus Engine.
+  - The port scanner(s) used.
+  - The port range scanned.
+  - The ping round trip time 
+  - Whether credentialed or third-party patch management
+    checks are possible.
+  - Whether the display of superseded patches is enabled
+  - The date of the scan.
+  - The duration of the scan.
+  - The number of hosts scanned in parallel.
+  - The number of checks done in parallel.","n/a","","Information about this scan : 
+
+Nessus version : 10.12.0
+Nessus build : 20184
+Plugin feed version : 202606061519
+Scanner edition used : Nessus
+Scanner OS : WINDOWS
+Scanner distribution : win-x86-64
+Scan type : Normal
+Scan name : template
+Scan policy used : Advanced Scan
+Scanner IP : 127.0.0.1
+Ping RTT : Unavailable
+Thorough tests : no
+Experimental tests : no
+Scan for Unpatched Vulnerabilities : yes
+Plugin debugging enabled : no
+Paranoia level : 0
+Report verbosity : 2
+Safe checks : yes
+Optimize the test : yes
+Credentialed checks : no
+Patch management checks : None
+Display superseded patches : yes (supersedence plugin did not launch)
+CGI scanning : enabled
+Web application tests : enabled
+Web app tests -  Test mode : some_combinations
+Web app tests -  Try all HTTP methods : no
+Web app tests -  Maximum run time : 5 minutes.
+Web app tests -  Stop at first flaw : never
+Max hosts : 50
+Max checks : 5
+Recv timeout : 5
+Backports : None
+Allow post-scan editing : Yes
+Nessus Plugin Signature Checking : Enabled
+Audit File Signature Checking : Disabled
+Scan Start Date : 2026/6/7 8:39 India Standard Time (UTC +05:30)
+Scan duration : 1111 sec
+Scan for malware : yes
+Fully Scan Operational Technology devices : yes
+Safely Scan Operational Technology devices with OT Discovery : no (not licensed)
+"
+"21643","","","None","localhost","tcp","8834","SSL Cipher Suites Supported","The remote service encrypts communications using SSL.","This plugin detects which SSL ciphers are supported by the remote
+service for encrypting communications.","n/a","https://www.openssl.org/docs/man1.0.2/man1/ciphers.html
+http://www.nessus.org/u?e17ffced","
+Here is the list of SSL ciphers supported by the remote server :
+Each group is reported per SSL Version.
+
+SSL Version : TLSv1.2
+  High Strength Ciphers (>= 112-bit key)
+
+    Name                          Code             KEX           Auth     Encryption             MAC
+    ----------------------        ----------       ---           ----     ---------------------  ---
+    ECDHE-RSA-AES128-SHA256       0xC0, 0x2F       ECDHE         RSA      AES-GCM(128)           SHA256
+    ECDHE-RSA-AES256-SHA384       0xC0, 0x30       ECDHE         RSA      AES-GCM(256)           SHA384
+
+The fields above are :
+
+  {Tenable ciphername}
+  {Cipher ID code}
+  Kex={key exchange}
+  Auth={authentication}
+  Encrypt={symmetric encryption method}
+  MAC={message authentication code}
+  {export flag}
+"
+"21745","","","None","localhost","tcp","0","OS Security Patch Assessment Failed","Errors prevented OS Security Patch Assessment.","OS Security Patch Assessment is not available for this host because
+either the credentials supplied in the scan policy did not allow
+Nessus to log into it or some other problem occurred.","Fix the problem(s) so that OS Security Patch Assessment is possible.","","
+The following service errors were logged :
+
+  - Plugin      : smb_login.nasl
+    Plugin ID   : 10394
+    Plugin Name : Microsoft Windows SMB Log In Possible
+    Protocol    : SMB
+    Message     : 
+It was not possible to log into the remote host via smb (invalid credentials).
+"
+"22964","","","None","localhost","tcp","3000","Service Detection","The remote service could be identified.","Nessus was able to identify the remote service by its banner or by
+looking at the error message it sends when it receives an HTTP
+request.","n/a","","A web server is running on this port."
+"22964","","","None","localhost","tcp","5040","Service Detection","The remote service could be identified.","Nessus was able to identify the remote service by its banner or by
+looking at the error message it sends when it receives an HTTP
+request.","n/a","","The service closed the connection without sending any data.
+It might be protected by some sort of TCP wrapper."
+"22964","","","None","localhost","tcp","5357","Service Detection","The remote service could be identified.","Nessus was able to identify the remote service by its banner or by
+looking at the error message it sends when it receives an HTTP
+request.","n/a","","A web server is running on this port."
+"22964","","","None","localhost","tcp","8834","Service Detection","The remote service could be identified.","Nessus was able to identify the remote service by its banner or by
+looking at the error message it sends when it receives an HTTP
+request.","n/a","","A TLSv1.3 server answered on this port.
+"
+"22964","","","None","localhost","tcp","8834","Service Detection","The remote service could be identified.","Nessus was able to identify the remote service by its banner or by
+looking at the error message it sends when it receives an HTTP
+request.","n/a","","A web server is running on this port through TLSv1.3."
+"22964","","","None","localhost","tcp","49682","Service Detection","The remote service could be identified.","Nessus was able to identify the remote service by its banner or by
+looking at the error message it sends when it receives an HTTP
+request.","n/a","","A web server is running on this port."
+"24260","","","None","localhost","tcp","3000","HyperText Transfer Protocol (HTTP) Information","Some information about the remote HTTP configuration can be extracted.","This test gives some information about the remote HTTP protocol - the
+version used, whether HTTP Keep-Alive is enabled, etc... 
+
+This test is informational only and does not denote any security
+problem.","n/a","","
+Response Code : HTTP/1.1 302 Found
+
+Protocol version : HTTP/1.1
+HTTP/2 TLS Support: No
+HTTP/2 Cleartext Support: No
+SSL : no
+Keep-Alive : no
+Options allowed : (Not implemented)
+Headers :
+
+  Server: ntopng 6.7.260312 (x64)
+  Set-Cookie: session=; HttpOnly; path=/; expires=Thu, 01-Jan-1970 00:00:01 GMT; max-age=0; HttpOnly; SameSite=lax
+  Location: /lua/login.lua?referer=localhost%3A3000%2F
+  
+Response Body :
+
+"
+"24260","","","None","localhost","tcp","8834","HyperText Transfer Protocol (HTTP) Information","Some information about the remote HTTP configuration can be extracted.","This test gives some information about the remote HTTP protocol - the
+version used, whether HTTP Keep-Alive is enabled, etc... 
+
+This test is informational only and does not denote any security
+problem.","n/a","","
+Response Code : HTTP/1.1 200 OK
+
+Protocol version : HTTP/1.1
+HTTP/2 TLS Support: No
+HTTP/2 Cleartext Support: No
+SSL : yes
+Keep-Alive : no
+Options allowed : (Not implemented)
+Headers :
+
+  Cache-Control: must-revalidate
+  X-Frame-Options: DENY
+  Content-Type: text/html
+  ETag: 2fd4a747d3c7104f3e146ba6b1258bb6
+  Connection: close
+  X-XSS-Protection: 1; mode=block
+  Server: NessusWWW
+  Date: Sun, 07 Jun 2026 03:13:39 GMT
+  X-Content-Type-Options: nosniff
+  Content-Length: 1664
+  Content-Security-Policy: upgrade-insecure-requests; block-all-mixed-content; form-action 'self'; frame-ancestors 'none'; frame-src https://store.tenable.com www.youtube.com; default-src 'self'; connect-src 'self' data.nessus-telemetry.tenable.com content.nessus-telemetry.tenable.com api.tenable.com www.tenable.com; script-src 'self' content.nessus-telemetry.tenable.com www.tenable.com; img-src 'self' data: content.nessus-telemetry.tenable.com data.nessus-telemetry.tenable.com pendo-static-5689996938182656.storage.googleapis.com s.ytimg.com i.ytimg.com; style-src 'self' content.nessus-telemetry.tenable.com data.nessus-telemetry.tenable.com pendo-static-5689996938182656.storage.googleapis.com www.tenable.com; object-src 'none'; base-uri 'self';
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  Expect-CT: max-age=0
+  
+Response Body :
+
+<!doctype html>
+<html lang=""en"">
+    <head>
+        <meta http-equiv=""X-UA-Compatible"" content=""IE=edge,chrome=1"" />
+        <meta http-equiv=""Content-Security-Policy"" content=""upgrade-insecure-requests; block-all-mixed-content; form-action 'self'; frame-src https://store.tenable.com www.youtube.com; default-src 'self'; connect-src 'self' data.nessus-telemetry.tenable.com content.nessus-telemetry.tenable.com api.tenable.com www.tenable.com; script-src 'self' content.nessus-telemetry.tenable.com www.tenable.com; img-src 'self' data: data.nessus-telemetry.tenable.com content.nessus-telemetry.tenable.com pendo-static-5689996938182656.storage.googleapis.com s.ytimg.com i.ytimg.com; style-src 'self' content.nessus-telemetry.tenable.com data.nessus-telemetry.tenable.com pendo-static-5689996938182656.storage.googleapis.com www.tenable.com; object-src 'none'; base-uri 'self';"" />
+        <meta name=""viewport"" content=""width=device-width, initial-scale=1"">
+        <meta charset=""utf-8"" />
+        <title>Nessus</title>
+        <link rel=""stylesheet"" href=""nessus6.css"" id=""theme-link"" />
+        <link rel=""stylesheet"" href=""tenable_links.css?v=ac05d80f1e3731b79d12103cdf9367fc"" />
+        <link rel=""stylesheet"" href=""wizard_templates.css?v=963bf05a9ad52be338883f6ba80048a1"" />
+        <!--[if lt IE 11]>
+            <script>
+                window.location = '/unsupported6.html';
+            </script>
+        <![endif]-->
+        <script src=""nessus6.js?v=1776902038550""></script>
+        <script src=""pendo-client.js""></script>
+        <!--Resource-Script-->
+    </head>
+    <body>
+        <div id=""winter-snowfall-container""></div>
+    </body>
+</html>
+"
+"24260","","","None","localhost","tcp","49682","HyperText Transfer Protocol (HTTP) Information","Some information about the remote HTTP configuration can be extracted.","This test gives some information about the remote HTTP protocol - the
+version used, whether HTTP Keep-Alive is enabled, etc... 
+
+This test is informational only and does not denote any security
+problem.","n/a","","
+Response Code : HTTP/1.1 200 OK
+
+Protocol version : HTTP/1.1
+HTTP/2 TLS Support: No
+HTTP/2 Cleartext Support: No
+SSL : no
+Keep-Alive : no
+Options allowed : (Not implemented)
+Headers :
+
+  Cache-Control: no-cache
+  Date: 2026/06/07 03:13:39.151
+  CONTENT-LANGUAGE: en
+  Connection: close
+  Content-Length: 496
+  Content-Type: text/html
+  
+Response Body :
+
+<html>
+<head>
+<title>Fing Device Recognition</title>
+<STYLE>BODY { FONT-SIZE: 12px; FONT-FAMILY: Tahoma }
+</STYLE>
+</head>
+<body bgcolor=""#ffffff"">
+<center>
+<br><br><br><br>
+<img src=""https://www.fing.com/img/logo.png"" />
+<br><br>
+<h1 style=""color:#009AEE"">Your device is being recognized, thank you!</h1>
+<br><br>
+<h2 style=""color:#555555"">Check your device in Fing in a couple minutes,</h2>
+<h2 style=""color:#555555"">the improved recognition can take some time.</h2>
+</center>
+</body>
+</html>
+"
+"26194","","2.6","Low","localhost","tcp","3000","Web Server Transmits Cleartext Credentials","The remote web server might transmit credentials in cleartext.","The remote web server contains several HTML form fields containing
+an input of type 'password' which transmit their information to
+a remote web server in cleartext.
+
+An attacker eavesdropping the traffic between web browser and 
+server may obtain logins and passwords of valid users.","Make sure that every sensitive form transmits content over HTTPS.","","Page : /lua/login.lua?referer=localhost%3A3000%2F
+Destination Page: /authorize.html
+
+Page : /lua/login.lua?referer=localhost%3A3000%2Flua
+Destination Page: /authorize.html
+
+Page : /lua/login.lua?referer=localhost%3A3000%2Fdist
+Destination Page: /authorize.html
+
+Page : /lua/login.lua?referer=localhost%3A3000%2Ffavicon.ico
+Destination Page: /authorize.html
+
+Page : /lua/login.lua?reason=wrong-credentials
+Destination Page: /authorize.html
+
+"
+"33817","","","None","localhost","tcp","3000","CGI Generic Tests Load Estimation (all tests)","Load estimation for web application tests.","This script computes the maximum number of requests that would be done 
+by the generic web tests, depending on miscellaneous options. 
+It does not perform any test by itself.
+
+The results can be used to estimate the duration of these tests, or 
+the complexity of additional manual tests.
+
+Note that the script does not try to compute this duration based 
+on external factors such as the network and web servers loads.","n/a","","Here are the estimated number of requests in miscellaneous modes
+for one method only (GET or POST) :
+[Single / Some Pairs / All Pairs / Some Combinations / All Combinations]
+
+arbitrary command execution              : S=96         SP=288       AP=288       SC=544       AC=544      
+format string                            : S=12         SP=36        AP=36        SC=68        AC=68       
+SQL injection (2nd order)                : S=6          SP=18        AP=18        SC=34        AC=34       
+directory traversal (extended test)      : S=306        SP=918       AP=918       SC=1734      AC=1734     
+on site request forgery                  : S=1          SP=1         AP=1         SC=1         AC=1        
+SSI injection                            : S=18         SP=54        AP=54        SC=102       AC=102      
+directory traversal                      : S=150        SP=450       AP=450       SC=850       AC=850      
+XML injection                            : S=6          SP=18        AP=18        SC=34        AC=34       
+script injection                         : S=1          SP=1         AP=1         SC=1         AC=1        
+SQL injection                            : S=144        SP=432       AP=432       SC=816       AC=816      
+local file inclusion                     : S=6          SP=18        AP=18        SC=34        AC=34       
+header injection                         : S=2          SP=2         AP=2         SC=2         AC=2        
+injectable parameter                     : S=12         SP=36        AP=36        SC=68        AC=68       
+blind SQL injection (4 requests)         : S=24         SP=72        AP=72        SC=136       AC=136      
+unseen parameters                        : S=210        SP=630       AP=630       SC=1190      AC=1190     
+persistent XSS                           : S=24         SP=72        AP=72        SC=136       AC=136      
+HTML injection                           : S=5          SP=5         AP=5         SC=5         AC=5        
+web code injection                       : S=6          SP=18        AP=18        SC=34        AC=34       
+cross-site scripting (extended patterns) : S=6          SP=6         AP=6         SC=6         AC=6        
+arbitrary command execution (time based) : S=36         SP=108       AP=108       SC=204       AC=204      
+cross-site scripting (comprehensive test): S=24         SP=72        AP=72        SC=136       AC=136      
+HTTP response splitting                  : S=9          SP=9         AP=9         SC=9         AC=9        
+blind SQL injection                      : S=72         SP=216       AP=216       SC=408       AC=408      
+directory traversal (write access)       : S=12         SP=36        AP=36        SC=68        AC=68       
+
+All tests                                : S=1188       SP=3516      AP=3516      SC=6620      AC=6620     
+
+Here are the estimated number of requests in miscellaneous modes
+for both methods (GET and POST) :
+[Single / Some Pairs / All Pairs / Some Combinations / All Combinations]
+
+arbitrary command execution              : S=192        SP=576       AP=576       SC=1088      AC=1088     
+format string                            : S=24         SP=72        AP=72        SC=136       AC=136      
+SQL injection (2nd order)                : S=12         SP=36        AP=36        SC=68        AC=68       
+directory traversal (extended test)      : S=612        SP=1836      AP=1836      SC=3468      AC=3468     
+on site request forgery                  : S=2          SP=2         AP=2         SC=2         AC=2        
+SSI injection                            : S=36         SP=108       AP=108       SC=204       AC=204      
+directory traversal                      : S=300        SP=900       AP=900       SC=1700      AC=1700     
+XML injection                            : S=12         SP=36        AP=36        SC=68        AC=68       
+script injection                         : S=2          SP=2         AP=2         SC=2         AC=2        
+SQL injection                            : S=288        SP=864       AP=864       SC=1632      AC=1632     
+local file inclusion                     : S=12         SP=36        AP=36        SC=68        AC=68       
+header injection                         : S=4          SP=4         AP=4         SC=4         AC=4        
+injectable parameter                     : S=24         SP=72        AP=72        SC=136       AC=136      
+blind SQL injection (4 requests)         : S=48         SP=144       AP=144       SC=272       AC=272      
+unseen parameters                        : S=420        SP=1260      AP=1260      SC=2380      AC=2380     
+persistent XSS                           : S=48         SP=144       AP=144       SC=272       AC=272      
+HTML injection                           : S=10         SP=10        AP=10        SC=10        AC=10       
+web code injection                       : S=12         SP=36        AP=36        SC=68        AC=68       
+cross-site scripting (extended patterns) : S=12         SP=12        AP=12        SC=12        AC=12       
+arbitrary command execution (time based) : S=72         SP=216       AP=216       SC=408       AC=408      
+cross-site scripting (comprehensive test): S=48         SP=144       AP=144       SC=272       AC=272      
+HTTP response splitting                  : S=18         SP=18        AP=18        SC=18        AC=18       
+blind SQL injection                      : S=144        SP=432       AP=432       SC=816       AC=816      
+directory traversal (write access)       : S=24         SP=72        AP=72        SC=136       AC=136      
+
+All tests                                : S=2376       SP=7032      AP=7032      SC=13240     AC=13240    
+
+Your mode : some_combinations, GET or POST.
+Maximum number of requests : 6620
+"
+"40406","","","None","localhost","tcp","3000","CGI Generic Tests HTTP Errors","Nessus encountered errors while running its generic CGI attacks.","Nessus ran into trouble while running its generic CGI tests against
+the remote web server (for example, connection refused, timeout, etc). 
+When this happens, Nessus aborts the current test and switches to the
+next CGI script on the same port or to another web server.  Thus, test
+results may be incomplete.","Rescan with a longer network timeout or less parallelism for example,
+by changing the following options in the scan policy :
+
+  - Network -> Network Receive Timeout (check_read_timeout)
+
+  - Options -> Number of hosts in parallel (max_hosts)
+
+  - Options -> Number of checks in parallel (max_checks)","","
+Nessus encountered :
+
+  - 1 error involving arbitrary command execution (time based) checks :
+  - 1 error involving SSI injection (on HTTP headers) checks :
+   . [ERROR: error code missing] Encountered an error on port 3000 during operation: reading the HTTP status line.
+  - 1 error involving blind SQL injection checks :
+   . [ERROR: error code missing] Encountered an error on port 3000 during operation: reading the HTTP status line.
+  - 1 error involving SQL injection (on HTTP headers) checks :
+   . [ERROR: error code missing] Encountered an error on port 3000 during operation: reading the HTTP status line.
+  - 1 error involving SQL injection (on parameters names) checks :
+   . [ERROR: error code missing] Encountered an error on port 3000 during operation: reading the HTTP status line.
+  - 1 error involving XSS (on HTTP headers) checks :
+   . [ERROR: error code missing] Encountered an error on port 3000 during operation: reading the HTTP status line.
+  - 1 error involving XML injection checks :
+   . [ERROR: error code missing] Encountered an error on port 3000 during operation: reading the HTTP status line.
+"
+"40773","","","None","localhost","tcp","3000","Web Application Potentially Sensitive CGI Parameter Detection","An application was found that may use CGI parameters to control
+sensitive information.","According to their names, some CGI parameters may control sensitive
+data (e.g., ID, privileges, commands, prices, credit card data, etc.). 
+In the course of using an application, these variables may disclose
+sensitive data or be prone to tampering that could result in privilege
+escalation.  These parameters should be examined to determine what
+type of data is controlled and if it poses a security risk.
+
+** This plugin only reports information that may be useful for auditors
+** or pen-testers, not a real flaw.","Ensure sensitive data is not disclosed by CGI parameters.  In
+addition, do not use CGI parameters to control access to resources or
+privileges.","","
+Potentially sensitive parameters for CGI /authorize.html :
+
+password : Possibly a clear or hashed password, vulnerable to sniffing or dictionary attack
+user : Potential horizontal privilege escalation - try another user ID
+
+"
+"42410","","","None","localhost","tcp","445","Microsoft Windows NTLMSSP Authentication Request Remote Network Name Disclosure","It is possible to obtain the network name of the remote host.","The remote host listens on tcp port 445 and replies to SMB requests.
+
+By sending an NTLMSSP authentication request it is possible to obtain
+the name of the remote system and the name of its domain.","n/a","","The following 2 NetBIOS names have been gathered :
+
+ SAINT-LT         = Computer name
+ SAINT-LT         = Workgroup / Domain name
+"
+"42799","","","None","localhost","tcp","5357","Broken Web Servers","Tests on this web server have been disabled.","The remote web server seems password protected or misconfigured.  
+Further tests on it were disabled so that the whole scan is not 
+slowed down.","n/a","","
+This web server was declared broken by :
+ pytorch_torchserve_detect.nbin
+for the following reason :
+ The server answered with a 503 code (overloaded).
+
+"
+"42822","","","None","localhost","tcp","8834","Strict Transport Security (STS) Detection","The remote web server implements Strict Transport Security.","The remote web server implements Strict Transport Security (STS).
+The goal of STS is to make sure that a user does not accidentally
+downgrade the security of his or her browser.
+
+All unencrypted HTTP connections are redirected to HTTPS.  The browser
+is expected to treat all cookies as 'secure' and to close the
+connection in the event of potentially insecure situations.","n/a","http://www.nessus.org/u?2fb3aca6","
+The STS header line is :
+
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+"
+"43111","","","None","localhost","tcp","3000","HTTP Methods Allowed (per directory)","This plugin determines which HTTP methods are allowed on various CGI
+directories.","By calling the OPTIONS method, it is possible to determine which HTTP
+methods are allowed on each directory.
+
+The following HTTP methods are considered insecure:
+  PUT, DELETE, CONNECT, TRACE, HEAD
+
+Many frameworks and languages treat 'HEAD' as a 'GET' request, albeit
+one without any body in the response. If a security constraint was
+set on 'GET' requests such that only 'authenticatedUsers' could
+access GET requests for a particular servlet or resource, it would be
+bypassed for the 'HEAD' version. This allowed unauthorized blind
+submission of any privileged GET request.
+
+As this list may be incomplete, the plugin also tests - if 'Thorough
+tests' are enabled or 'Enable web applications tests' is set to 'yes'
+in the scan policy - various known HTTP methods on each directory and
+considers them as unsupported if it receives a response code of 400,
+403, 405, or 501.
+
+Note that the plugin output is only informational and does not
+necessarily indicate the presence of any security vulnerabilities.","n/a","http://www.nessus.org/u?d9c03a9a
+http://www.nessus.org/u?b019cbdb
+https://www.owasp.org/index.php/Test_HTTP_Methods_(OTG-CONFIG-006)","
+Based on tests of each method : 
+
+  - HTTP methods ACL BASELINE-CONTROL BCOPY BDELETE BMOVE BPROPFIND 
+    BPROPPATCH CHECKIN CHECKOUT COPY DEBUG DELETE GET HEAD INDEX 
+    LABEL LOCK MERGE MKACTIVITY MKCOL MKWORKSPACE MOVE NOTIFY OPTIONS 
+    ORDERPATCH PATCH POLL POST PROPFIND PROPPATCH PUT REPORT 
+    RPC_IN_DATA RPC_OUT_DATA SEARCH SUBSCRIBE TRACE UNCHECKOUT UNLOCK 
+    UNSUBSCRIBE UPDATE VERSION-CONTROL X-MS-ENUMATTS are allowed on : 
+
+    /
+    /dist
+    /lua
+
+  - Invalid/unknown HTTP methods are allowed on :
+
+    /
+    /dist
+    /lua
+"
+"43111","","","None","localhost","tcp","8834","HTTP Methods Allowed (per directory)","This plugin determines which HTTP methods are allowed on various CGI
+directories.","By calling the OPTIONS method, it is possible to determine which HTTP
+methods are allowed on each directory.
+
+The following HTTP methods are considered insecure:
+  PUT, DELETE, CONNECT, TRACE, HEAD
+
+Many frameworks and languages treat 'HEAD' as a 'GET' request, albeit
+one without any body in the response. If a security constraint was
+set on 'GET' requests such that only 'authenticatedUsers' could
+access GET requests for a particular servlet or resource, it would be
+bypassed for the 'HEAD' version. This allowed unauthorized blind
+submission of any privileged GET request.
+
+As this list may be incomplete, the plugin also tests - if 'Thorough
+tests' are enabled or 'Enable web applications tests' is set to 'yes'
+in the scan policy - various known HTTP methods on each directory and
+considers them as unsupported if it receives a response code of 400,
+403, 405, or 501.
+
+Note that the plugin output is only informational and does not
+necessarily indicate the presence of any security vulnerabilities.","n/a","http://www.nessus.org/u?d9c03a9a
+http://www.nessus.org/u?b019cbdb
+https://www.owasp.org/index.php/Test_HTTP_Methods_(OTG-CONFIG-006)","
+Based on tests of each method : 
+
+  - HTTP method GET is allowed on :
+
+    /
+
+"
+"43111","","","None","localhost","tcp","49682","HTTP Methods Allowed (per directory)","This plugin determines which HTTP methods are allowed on various CGI
+directories.","By calling the OPTIONS method, it is possible to determine which HTTP
+methods are allowed on each directory.
+
+The following HTTP methods are considered insecure:
+  PUT, DELETE, CONNECT, TRACE, HEAD
+
+Many frameworks and languages treat 'HEAD' as a 'GET' request, albeit
+one without any body in the response. If a security constraint was
+set on 'GET' requests such that only 'authenticatedUsers' could
+access GET requests for a particular servlet or resource, it would be
+bypassed for the 'HEAD' version. This allowed unauthorized blind
+submission of any privileged GET request.
+
+As this list may be incomplete, the plugin also tests - if 'Thorough
+tests' are enabled or 'Enable web applications tests' is set to 'yes'
+in the scan policy - various known HTTP methods on each directory and
+considers them as unsupported if it receives a response code of 400,
+403, 405, or 501.
+
+Note that the plugin output is only informational and does not
+necessarily indicate the presence of any security vulnerabilities.","n/a","http://www.nessus.org/u?d9c03a9a
+http://www.nessus.org/u?b019cbdb
+https://www.owasp.org/index.php/Test_HTTP_Methods_(OTG-CONFIG-006)","
+Based on tests of each method : 
+
+  - HTTP methods ACL BASELINE-CONTROL BCOPY BDELETE BMOVE BPROPFIND 
+    BPROPPATCH CHECKIN CHECKOUT COPY DEBUG DELETE GET HEAD INDEX 
+    LABEL LOCK MERGE MKACTIVITY MKCOL MKWORKSPACE MOVE NOTIFY OPTIONS 
+    ORDERPATCH PATCH POLL POST PROPFIND PROPPATCH PUT REPORT 
+    RPC_IN_DATA RPC_OUT_DATA SEARCH SUBSCRIBE TRACE UNCHECKOUT UNLOCK 
+    UNSUBSCRIBE UPDATE VERSION-CONTROL X-MS-ENUMATTS are allowed on : 
+
+    /
+
+  - Invalid/unknown HTTP methods are allowed on :
+
+    /
+"
+"45590","","","None","localhost","tcp","0","Common Platform Enumeration (CPE)","It was possible to enumerate CPE names that matched on the remote
+system.","By using information obtained from a Nessus scan, this plugin reports
+CPE (Common Platform Enumeration) matches for various hardware and
+software products found on a host. 
+
+Note that if an official CPE is not available for the product, this
+plugin computes the best possible CPE based on the information
+available from the scan.","n/a","http://cpe.mitre.org/
+https://nvd.nist.gov/products/cpe","
+The remote operating system matched the following CPE : 
+
+  cpe:/o:microsoft:windows -> Microsoft Windows
+
+Following application CPE matched on the remote system : 
+
+  cpe:/a:tenable:nessus -> Tenable Nessus
+"
+"47830","","","None","localhost","tcp","3000","CGI Generic Injectable Parameter","Some CGIs are candidate for extended injection tests.","Nessus was able to to inject innocuous strings into CGI parameters
+and read them back in the HTTP response.
+
+The affected parameters are candidates for extended injection tests
+like cross-site scripting attacks.
+
+This is not a weakness per se, the main purpose of this test is to speed
+up other scripts.  The results may be useful for a human pen-tester.","n/a","","
+Using the GET HTTP method, Nessus found that :
+
++ The following resources may be vulnerable to injectable parameter :
+
++ The 'referer' parameter of the /lua/login.lua CGI :
+
+/lua/login.lua?referer=vafvlo
+
+-------- output --------
+
+<input type=""hidden"" class=""form-control"" name=""user"">
+<input type=""hidden"" class=""form-control"" name=""referer"" value=""vafvlo"">
+
+<h1 class=""h3 mb-3 fw-normal"">Welcome to ntopng</h1>
+------------------------
+
+/lua/login.lua?reason=wrong-credentials&referer=vafvlo
+
+-------- output --------
+
+<input type=""hidden"" class=""form-control"" name=""user"">
+<input type=""hidden"" class=""form-control"" name=""referer"" value=""vafvlo"">
+
+<h1 class=""h3 mb-3 fw-normal"">Welcome to ntopng</h1>
+------------------------
+
+Clicking directly on these URLs should exhibit the issue :
+(you will probably need to read the HTML source)
+
+http://localhost:3000/lua/login.lua?referer=vafvlo
+http://localhost:3000/lua/login.lua?reason=wrong-credentials&referer=vafvlo
+
+"
+"49704","","","None","localhost","tcp","3000","External URLs","Links to external sites were gathered.","Nessus gathered HREF links to external sites by crawling the remote
+web server.","n/a","","
+8 external URLs were gathered on this web server : 
+URL...                                  - Seen on...
+
+http://www.gnu.org/copyleft/gpl.html    - /lua/login.lua?referer=localhost%3A3000%2F
+https://github.com/ntop                 - /lua/login.lua?referer=localhost%3A3000%2F
+https://www.ntop.org/community/         - /lua/login.lua?referer=localhost%3A3000%2F
+
+https://www.ntop.org/guides/ntopng/faq.html#cannot-login-into-the-gui - /lua/login.lua?referer=localhost%3A3000%2F
+https://www.ntop.org/support/documentation/documentation/ - /lua/login.lua?referer=localhost%3A3000%2F
+https://www.ntop.org/support/documentation/faq/ - /lua/login.lua?referer=localhost%3A3000%2F
+https://www.ntop.org/support/need-help-2/commercial-support/ - /lua/login.lua?referer=localhost%3A3000%2F
+https://www.ntop.org/support/need-help-2/contact-us/ - /lua/login.lua?referer=localhost%3A3000%2F
+"
+"50344","","","None","localhost","tcp","3000","Missing or Permissive Content-Security-Policy frame-ancestors HTTP Response Header","The remote web server does not take steps to mitigate a class of web
+application vulnerabilities.","The remote web server in some responses sets a permissive
+Content-Security-Policy (CSP) frame-ancestors response header or does
+not set one at all.
+
+The CSP frame-ancestors header has been proposed by the W3C Web
+Application Security Working Group as a way to mitigate cross-site
+scripting and clickjacking attacks.","Set a non-permissive Content-Security-Policy frame-ancestors header
+for all requested resources.","http://www.nessus.org/u?55aa8f57
+http://www.nessus.org/u?07cc2a06
+https://content-security-policy.com/
+https://www.w3.org/TR/CSP2/","
+The following pages do not set a Content-Security-Policy frame-ancestors response header or set a permissive policy:
+
+  - http://localhost:3000/lua/login.lua?reason=wrong-credentials
+  - http://localhost:3000/lua/login.lua?referer=localhost%3A3000%2F
+  - http://localhost:3000/lua/login.lua?referer=localhost%3A3000%2Fdist
+  - http://localhost:3000/lua/login.lua?referer=localhost%3A3000%2Ffavicon.ico
+  - http://localhost:3000/lua/login.lua?referer=localhost%3A3000%2Flua
+"
+"50344","","","None","localhost","tcp","49682","Missing or Permissive Content-Security-Policy frame-ancestors HTTP Response Header","The remote web server does not take steps to mitigate a class of web
+application vulnerabilities.","The remote web server in some responses sets a permissive
+Content-Security-Policy (CSP) frame-ancestors response header or does
+not set one at all.
+
+The CSP frame-ancestors header has been proposed by the W3C Web
+Application Security Working Group as a way to mitigate cross-site
+scripting and clickjacking attacks.","Set a non-permissive Content-Security-Policy frame-ancestors header
+for all requested resources.","http://www.nessus.org/u?55aa8f57
+http://www.nessus.org/u?07cc2a06
+https://content-security-policy.com/
+https://www.w3.org/TR/CSP2/","
+The following pages do not set a Content-Security-Policy frame-ancestors response header or set a permissive policy:
+
+  - http://localhost:49682/
+"
+"50345","","","None","localhost","tcp","49682","Missing or Permissive X-Frame-Options HTTP Response Header","The remote web server does not take steps to mitigate a class of web
+application vulnerabilities.","The remote web server in some responses sets a permissive
+X-Frame-Options response header or does not set one at all.
+
+The X-Frame-Options header has been proposed by Microsoft as a way to
+mitigate clickjacking attacks and is currently supported by all major
+browser vendors","Set a properly configured X-Frame-Options header for all requested
+resources.","https://en.wikipedia.org/wiki/Clickjacking
+http://www.nessus.org/u?399b1f56","
+The following pages do not set a X-Frame-Options response header or set a permissive policy:
+
+  - http://localhost:49682/
+"
+"54615","","","None","localhost","tcp","0","Device Type","It is possible to guess the remote device type.","Based on the remote operating system, it is possible to determine
+what the remote system type is (eg: a printer, router, general-purpose
+computer, etc).","n/a","","Remote device type : general-purpose
+Confidence level : 70
+"
+"56984","","","None","localhost","tcp","8834","SSL / TLS Versions Supported","The remote service encrypts communications.","This plugin detects which SSL and TLS versions are supported by the
+remote service for encrypting communications.","n/a","","
+This port supports TLSv1.3/TLSv1.2.
+"
+"57041","","","None","localhost","tcp","8834","SSL Perfect Forward Secrecy Cipher Suites Supported","The remote service supports the use of SSL Perfect Forward Secrecy
+ciphers, which maintain confidentiality even if the key is stolen.","The remote host supports the use of SSL ciphers that offer Perfect
+Forward Secrecy (PFS) encryption.  These cipher suites ensure that
+recorded SSL traffic cannot be broken at a future date if the server's
+private key is compromised.","n/a","https://www.openssl.org/docs/manmaster/man1/ciphers.html
+https://en.wikipedia.org/wiki/Diffie-Hellman_key_exchange
+https://en.wikipedia.org/wiki/Perfect_forward_secrecy","
+Here is the list of SSL PFS ciphers supported by the remote server :
+
+  High Strength Ciphers (>= 112-bit key)
+
+    Name                          Code             KEX           Auth     Encryption             MAC
+    ----------------------        ----------       ---           ----     ---------------------  ---
+    ECDHE-RSA-AES128-SHA256       0xC0, 0x2F       ECDHE         RSA      AES-GCM(128)           SHA256
+    ECDHE-RSA-AES256-SHA384       0xC0, 0x30       ECDHE         RSA      AES-GCM(256)           SHA384
+
+The fields above are :
+
+  {Tenable ciphername}
+  {Cipher ID code}
+  Kex={key exchange}
+  Auth={authentication}
+  Encrypt={symmetric encryption method}
+  MAC={message authentication code}
+  {export flag}
+"
+"58651","","","None","localhost","tcp","0","Netstat Active Connections","Active connections are enumerated via the 'netstat' command.","This plugin runs 'netstat' on the remote machine to enumerate all
+active 'ESTABLISHED' or 'LISTENING' tcp/udp connections.
+
+Note: The output for this plugin can be very long, and is not shown by default. To display it, enable verbose reporting in scan settings.","n/a","","
+Netstat output :
+
+Active Connections
+
+  Proto  Local Address          Foreign Address        State
+  TCP    0.0.0.0:135            0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:445            0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:2179           0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:3000           0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:5040           0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:5357           0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:6379           0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:8834           0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:49664          0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:49665          0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:49666          0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:49667          0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:49668          0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:49679          0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:49682          0.0.0.0:0              LISTENING
+  TCP    127.0.0.1:1001         0.0.0.0:0              LISTENING
+  TCP    127.0.0.1:1963         127.0.0.1:48080        ESTABLISHED
+  TCP    127.0.0.1:2276         127.0.0.1:48080        TIME_WAIT
+  TCP    127.0.0.1:2277         127.0.0.1:48080        TIME_WAIT
+  TCP    127.0.0.1:2287         127.0.0.1:48080        TIME_WAIT
+  TCP    127.0.0.1:2288         127.0.0.1:48080        TIME_WAIT
+  TCP    127.0.0.1:2289         127.0.0.1:2290         ESTABLISHED
+  TCP    127.0.0.1:2290         127.0.0.1:2289         ESTABLISHED
+  TCP    127.0.0.1:2293         127.0.0.1:2294         ESTABLISHED
+  TCP    127.0.0.1:2294         127.0.0.1:2293         ESTABLISHED
+  TCP    127.0.0.1:5939         0.0.0.0:0              LISTENING
+  TCP    127.0.0.1:6379         127.0.0.1:49669        ESTABLISHED
+  TCP    127.0.0.1:6379         127.0.0.1:49670        ESTABLISHED
+  TCP    127.0.0.1:6509         127.0.0.1:50446        ESTABLISHED
+  TCP    127.0.0.1:19294        0.0.0.0:0              LISTENING
+  TCP    127.0.0.1:21337        127.0.0.1:48080        TIME_WAIT
+  TCP    127.0.0.1:21338        127.0.0.1:48080        TIME_WAIT
+  TCP    127.0.0.1:21342        127.0.0.1:48080        TIME_WAIT
+  TCP    127.0.0.1:21343        127.0.0.1:48080        TIME_WAIT
+  TCP    127.0.0.1:21344        127.0.0.1:48080        TIME_WAIT
+  TCP    127.0.0.1:21345        127.0.0.1:48080        TIME_WAIT
+  TCP    127.0.0.1:22175        127.0.0.1:48080        ESTABLISHED
+  TCP    127.0.0.1:26501        127.0.0.1:50446        ESTABLISHED
+  TCP    127.0.0.1:38088        127.0.0.1:38089        ESTABLISHED
+  TCP    127.0.0.1:38089        127.0.0.1:38088        ESTABLISHED
+  TCP    127.0.0.1:38090        127.0.0.1:38091        ESTABLISHED
+  TCP    127.0.0.1:38091        127.0.0.1:38090        ESTABLISHED
+  TCP    127.0.0.1:38097        127.0.0.1:50446        ESTABLISHED
+  TCP    127.0.0.1:48080        0.0.0.0:0              LISTENING
+  TCP    127.0.0.1:48080        127.0.0.1:1963         ESTABLISHED
+  TCP    127.0.0.1:48080        127.0.0.1:22175        ESTABLISHED
+  TCP    127.0.0.1:48080        127.0.0.1:57267        ESTABLISHED
+  TCP    127.0.0.1:49669        127.0.0.1:6379         ESTABLISHED
+  TCP    127.0.0.1:49670        127.0.0.1:6379         ESTABLISHED
+  TCP    127.0.0.1:50266        127.0.0.1:50267        ESTABLISHED
+  TCP    127.0.0.1:50267        127.0.0.1:50266        ESTABLISHED
+  TCP    127.0.0.1:50305        127.0.0.1:50306        ESTABLISHED
+  TCP    127.0.0.1:50306        127.0.0.1:50305        ESTABLISHED
+  TCP    127.0.0.1:50313        127.0.0.1:50314        ESTABLISHED
+  TCP    127.0.0.1:50314        127.0.0.1:50313        ESTABLISHED
+  TCP    127.0.0.1:50446        0.0.0.0:0              LISTENING
+  TCP    127.0.0.1:50446        127.0.0.1:6509         ESTABLISHED
+  TCP    127.0.0.1:50446        127.0.0.1:26501        ESTABLISHED
+  TCP    127.0.0.1:50446        127.0.0.1:38097        ESTABLISHED
+  TCP    127.0.0.1:57267        127.0.0.1:48080        ESTABLISHED
+  TCP    172.25.160.1:139       0.0.0.0:0              LISTENING
+  TCP    192.168.1.4:139        0.0.0.0:0              LISTENING
+  TCP    192.168.1.4:2275       52.168.117.168:443     ESTABLISHED
+  TCP    192.168.1.4:15947      52.175.136.182:443     ESTABLISHED
+  TCP    192.168.1.4:18890      34.107.204.85:443      ESTABLISHED
+  TCP    192.168.1.4:18911      34.111.138.51:443      ESTABLISHED
+  TCP    192.168.1.4:33111      18.97.36.74:443        ESTABLISHED
+  TCP    192.168.1.4:36117      52.123.173.237:443     ESTABLISHED
+  TCP    192.168.1.4:44822      140.82.113.26:443      ESTABLISHED
+  TCP    192.168.1.4:48333      4.213.25.242:443       ESTABLISHED
+  TCP    192.168.1.4:48337      4.213.25.242:443       ESTABLISHED
+  TCP    192.168.1.4:49412      4.213.25.242:443       ESTABLISHED
+  TCP    192.168.1.4:59539      34.107.243.93:443      ESTABLISHED
+  TCP    192.168.56.1:139       0.0.0.0:0              LISTENING
+  TCP    [::]:135               [::]:0                 LISTENING
+  TCP    [::]:445               [::]:0                 LISTENING
+  TCP    [::]:2179              [::]:0                 LISTENING
+  TCP    [::]:5357              [::]:0                 LISTENING
+  TCP    [::]:8834              [::]:0                 LISTENING
+  TCP    [::]:49664             [::]:0                 LISTENING
+  TCP    [::]:49665             [::]:0                 LISTENING
+  TCP    [::]:49666             [::]:0                 LISTENING
+  TCP    [::]:49667             [::]:0                 LISTENING
+  TCP    [::]:49668             [::]:0                 LISTENING
+  TCP    [::]:49679             [::]:0                 LISTENING
+  TCP    [::1]:42050            [::]:0                 LISTENING
+  TCP    [2401:4900:882f:b449:f506:e6ed:3168:1f98]:11443  [2607:6bc0::10]:443    ESTABLISHED
+  TCP    [2401:4900:882f:b449:f506:e6ed:3168:1f98]:14764  [2606:4700:83b2:7cbc:c23b:8a3:5ff2:75c4]:443  ESTABLISHED
+  TCP    [2401:4900:882f:b449:f506:e6ed:3168:1f98]:17139  [2603:1040:f02:e::1ba]:443  ESTABLISHED
+  TCP    [2401:4900:882f:b449:f506:e6ed:3168:1f98]:20454  [2603:1046:c06:c14::2]:443  ESTABLISHED
+  TCP    [2401:4900:882f:b449:f506:e6ed:3168:1f98]:21336  [2606:4700:83b1:c4f:6afe:8a3:a873:e7f]:443  ESTABLISHED
+  TCP    [2401:4900:882f:b449:f506:e6ed:3168:1f98]:28873  [2603:1046:c06:cc1::2]:443  ESTABLISHED
+  TCP    [2401:4900:882f:b449:f506:e6ed:3168:1f98]:29760  [2404:6800:4003:c02::bc]:5228  ESTABLISHED
+  TCP    [2401:4900:882f:b449:f506:e6ed:3168:1f98]:43648  [2606:4700:83b1:d8b7:9a3b:8a4:ccf5:ac50]:443  ESTABLISHED
+  TCP    [2401:4900:882f:b449:f506:e6ed:3168:1f98]:43726  [2606:4700:83b1:d8b7:9afe:8a3:ccf5:ac50]:443  ESTABLISHED
+  TCP    [2401:4900:882f:b449:f506:e6ed:3168:1f98]:48063  [2603:1046:c04:80d::2]:443  ESTABLISHED
+  TCP    [2401:4900:882f:b449:f506:e6ed:3168:1f98]:48801  [2603:1040:5:3::a]:443  ESTABLISHED
+  TCP    [2401:4900:882f:b449:f506:e6ed:3168:1f98]:51707  [2603:1063:14::7a]:443  ESTABLISHED
+  TCP    [2401:4900:882f:b449:f506:e6ed:3168:1f98]:55140  [2600:140f:3::17c7:42c9]:443  ESTABLISHED
+  TCP    [2401:4900:882f:b449:f506:e6ed:3168:1f98]:58574  [2404:6800:4003:c02::bc]:5228  ESTABLISHED
+  TCP    [2401:4900:882f:b449:f506:e6ed:3168:1f98]:64075  [2606:50c0:8001::154]:443  ESTABLISHED
+  UDP    0.0.0.0:53             *:*                    
+  UDP    0.0.0.0:3702           *:*                    
+  UDP    0.0.0.0:3702           *:*                    
+  UDP    0.0.0.0:5050           *:*                    
+  UDP    0.0.0.0:5353           *:*                    
+  UDP    0.0.0.0:5353           *:*                    
+  UDP    0.0.0.0:5353           *:*                    
+  UDP    0.0.0.0:5353           *:*                    
+  UDP    0.0.0.0:5353           *:*                    
+  UDP    0.0.0.0:5353           *:*                    
+  UDP    0.0.0.0:5353           *:*                    
+  UDP    0.0.0.0:5353           *:*                    
+  UDP    0.0.0.0:5353           *:*                    
+  UDP    0.0.0.0:5353           *:*                    
+  UDP    0.0.0.0:5353           *:*                    
+  UDP    0.0.0.0:5353           *:*                    
+  UDP    0.0.0.0:5353           *:*                    
+  UDP    0.0.0.0:5353           *:*                    
+  UDP    0.0.0.0:5353           *:*                    
+  UDP    0.0.0.0:5353           *:*                    
+  UDP    0.0.0.0:5353           *:*                    
+  UDP    0.0.0.0:5353           *:*                    
+  UDP    0.0.0.0:5353           *:*                    
+  UDP    0.0.0.0:5353           *:*                    
+  UDP    0.0.0.0:5353           *:*                    
+  UDP    0.0.0.0:5355           *:*                    
+  UDP    0.0.0.0:49696          *:*                    
+  UDP    0.0.0.0:50087          *:*                    
+  UDP    0.0.0.0:50088          *:*                    
+  UDP    0.0.0.0:51384          *:*                    
+  UDP    0.0.0.0:53453          *:*                    
+  UDP    0.0.0.0:56563          0.0.0.2:443            
+  UDP    0.0.0.0:57359          *:*                    
+  UDP    0.0.0.0:59775          *:*                    
+  UDP    0.0.0.0:61075          *:*                    
+  UDP    0.0.0.0:61636          *:*                    
+  UDP    0.0.0.0:62805          *:*                    
+  UDP    0.0.0.0:62853          95.242.117.196:443     
+  UDP    0.0.0.0:62869          *:*                    
+  UDP    0.0.0.0:62870          *:*                    
+  UDP    0.0.0.0:64766          *:*                    
+  UDP    127.0.0.1:1900         *:*                    
+  UDP    127.0.0.1:49397        127.0.0.1:49397        
+  UDP    127.0.0.1:50245        *:*                    
+  UDP    127.0.0.1:64833        127.0.0.1:64833        
+  UDP    172.25.160.1:67        *:*                    
+  UDP    172.25.160.1:68        *:*                    
+  UDP    172.25.160.1:137       *:*                    
+  UDP    172.25.160.1:138       *:*                    
+  UDP    172.25.160.1:1900      *:*                    
+  UDP    172.25.160.1:2177      *:*                    
+  UDP    172.25.160.1:5353      *:*                    
+  UDP    172.25.160.1:50246     *:*                    
+  UDP    192.168.1.4:137        *:*                    
+  UDP    192.168.1.4:138        *:*                    
+  UDP    192.168.1.4:1900       *:*                    
+  UDP    192.168.1.4:2177       *:*                    
+  UDP    192.168.1.4:5353       *:*                    
+  UDP    192.168.1.4:50244      *:*                    
+  UDP    192.168.56.1:137       *:*                    
+  UDP    192.168.56.1:138       *:*                    
+  UDP    192.168.56.1:1900      *:*                    
+  UDP    192.168.56.1:2177      *:*                    
+  UDP    192.168.56.1:5353      *:*                    
+  UDP    192.168.56.1:50243     *:*                    
+  UDP    [::]:3702              *:*                    
+  UDP    [::]:3702              *:*                    
+  UDP    [::]:5353              *:*                    
+  UDP    [::]:5353              *:*                    
+  UDP    [::]:5353              *:*                    
+  UDP    [::]:5353              *:*                    
+  UDP    [::]:5353              *:*                    
+  UDP    [::]:5353              *:*                    
+  UDP    [::]:5353              *:*                    
+  UDP    [::]:5353              *:*                    
+  UDP    [::]:5353              *:*                    
+  UDP    [::]:5353              *:*                    
+  UDP    [::]:5353              *:*                    
+  UDP    [::]:5355              *:*                    
+  UDP    [::]:49697             *:*                    
+  UDP    [::]:50087             *:*                    
+  UDP    [::]:50088             *:*                    
+  UDP    [::]:51384             *:*                    
+  UDP    [::]:56563             [2603:1046:c06:c4e::2]:443  
+  UDP    [::]:59775             *:*                    
+  UDP    [::]:61637             *:*                    
+  UDP    [::]:62853             [2606:4700:83b2:7cbc:c2fd:8a3:5ff2:75c4]:443  
+  UDP    [::]:62871             *:*                    
+  UDP    [::1]:1900             *:*                    
+  UDP    [::1]:5353             *:*                    
+  UDP    [::1]:50241            *:*                    
+  UDP    [2401:4900:882f:b449:ad97:be5f:a77f:4e23]:2177  *:*                    
+  UDP    [2401:4900:882f:b449:f506:e6ed:3168:1f98]:2177  *:*                    
+  UDP    [fe80::4be0:f395:12ce:f2e%20]:1900  *:*                    
+  UDP    [fe80::4be0:f395:12ce:f2e%20]:2177  *:*                    
+  UDP    [fe80::4be0:f395:12ce:f2e%20]:50239  *:*                    
+  UDP    [fe80::883c:10ba:d55e:2d0e%3]:1900  *:*                    
+  UDP    [fe80::883c:10ba:d55e:2d0e%3]:2177  *:*                    
+  UDP    [fe80::883c:10ba:d55e:2d0e%3]:50240  *:*                    
+  UDP    [fe80::d4c0:3458:31df:bf12%49]:1900  *:*                    
+  UDP    [fe80::d4c0:3458:31df:bf12%49]:2177  *:*                    
+  UDP    [fe80::d4c0:3458:31df:bf12%49]:50242  *:*                    
+"
+"64582","","","None","localhost","tcp","0","Netstat Connection Information","Nessus was able to parse the results of the 'netstat' command on the
+remote host.","The remote host has listening ports or established connections that
+Nessus was able to extract from the results of the 'netstat' command.
+
+Note: The output for this plugin can be very long, and is not shown by default. To display it, enable verbose reporting in scan settings.","n/a","","tcp4 (listen)
+  src: [host=0.0.0.0, port=135]
+  dst: [host=0.0.0.0, port=0]
+
+tcp4 (listen)
+  src: [host=0.0.0.0, port=445]
+  dst: [host=0.0.0.0, port=0]
+
+tcp4 (listen)
+  src: [host=0.0.0.0, port=2179]
+  dst: [host=0.0.0.0, port=0]
+
+tcp4 (listen)
+  src: [host=0.0.0.0, port=3000]
+  dst: [host=0.0.0.0, port=0]
+
+tcp4 (listen)
+  src: [host=0.0.0.0, port=5040]
+  dst: [host=0.0.0.0, port=0]
+
+tcp4 (listen)
+  src: [host=0.0.0.0, port=5357]
+  dst: [host=0.0.0.0, port=0]
+
+tcp4 (listen)
+  src: [host=0.0.0.0, port=6379]
+  dst: [host=0.0.0.0, port=0]
+
+tcp4 (listen)
+  src: [host=0.0.0.0, port=8834]
+  dst: [host=0.0.0.0, port=0]
+
+tcp4 (listen)
+  src: [host=0.0.0.0, port=49664]
+  dst: [host=0.0.0.0, port=0]
+
+tcp4 (listen)
+  src: [host=0.0.0.0, port=49665]
+  dst: [host=0.0.0.0, port=0]
+
+tcp4 (listen)
+  src: [host=0.0.0.0, port=49666]
+  dst: [host=0.0.0.0, port=0]
+
+tcp4 (listen)
+  src: [host=0.0.0.0, port=49667]
+  dst: [host=0.0.0.0, port=0]
+
+tcp4 (listen)
+  src: [host=0.0.0.0, port=49668]
+  dst: [host=0.0.0.0, port=0]
+
+tcp4 (listen)
+  src: [host=0.0.0.0, port=49679]
+  dst: [host=0.0.0.0, port=0]
+
+tcp4 (listen)
+  src: [host=0.0.0.0, port=49682]
+  dst: [host=0.0.0.0, port=0]
+
+tcp4 (listen)
+  src: [host=127.0.0.1, port=1001]
+  dst: [host=0.0.0.0, port=0]
+
+tcp4 (established)
+  src: [host=127.0.0.1, port=1963]
+  dst: [host=127.0.0.1, port=48080]
+
+tcp4 (established)
+  src: [host=127.0.0.1, port=2276]
+  dst: [host=127.0.0.1, port=48080]
+
+tcp4 (established)
+  src: [host=127.0.0.1, port=2277]
+  dst: [host=127.0.0.1, port=48080]
+
+tcp4 (established)
+  src: [host=127.0.0.1, port=2287]
+  dst: [host=127.0.0.1, port=48080]
+
+tcp4 (established)
+  src: [host=127.0.0.1, port=2288]
+  dst: [host=127.0.0.1, port=48080]
+
+tcp4 (established)
+  src: [host=127.0.0.1, port=2289]
+  dst: [host=127.0.0.1, port=2290]
+
+tcp4 (established)
+  src: [host=127.0.0.1, port=2290]
+  dst: [host=127.0.0.1, port=2289]
+
+tcp4 (established)
+  src: [host=127.0.0.1, port=2293]
+  dst: [host=127.0.0.1, port=2294]
+
+tcp4 (established)
+  src: [host=127.0.0.1, port=2294]
+  dst: [host=127.0.0.1, port=2293]
+
+tcp4 (listen)
+  src: [host=127.0.0.1, port=5939]
+  dst: [host=0.0.0.0, port=0]
+
+tcp4 (established)
+  src: [host=127.0.0.1, port=6379]
+  dst: [host=127.0.0.1, port=49669]
+
+tcp4 (established)
+  src: [host=127.0.0.1, port=6379]
+  dst: [host=127.0.0.1, port=49670]
+
+tcp4 (established)
+  src: [host=127.0.0.1, port=6509]
+  dst: [host=127.0.0.1, port=50446]
+
+tcp4 (listen)
+  src: [host=127.0.0.1, port=19294]
+  dst: [host=0.0.0.0, port=0]
+
+tcp4 (established)
+  src: [host=127.0.0.1, port=21337]
+  dst: [host=127.0.0.1, port=48080]
+
+tcp4 (established)
+  src: [host=127.0.0.1, port=21338]
+  dst: [host=127.0.0.1, port=48080]
+
+tcp4 (established)
+  src: [host=127.0.0.1, port=21342]
+  dst: [host=127.0.0.1, port=48080]
+
+tcp4 (established)
+  src: [host=127.0.0.1, port=21343]
+  dst: [host=127.0.0.1, port=48080]
+
+tcp4 (established)
+  src: [host=127.0.0.1, port=21344]
+  dst: [host=127.0.0.1, port=48080]
+
+tcp4 (established)
+  src: [host=127.0.0.1, port=21345]
+  dst: [host=127.0.0.1, port=48080]
+
+tcp4 (established)
+  src: [host=127.0.0.1, port=22175]
+  dst: [host=127.0.0.1, port=48080]
+
+tcp4 (established)
+  src: [host=127.0.0.1, port=26501]
+  dst: [host=127.0.0.1, port=50446]
+
+tcp4 (established)
+  src: [host=127.0.0.1, port=38088]
+  dst: [host=127.0.0.1, port=38089]
+
+tcp4 (established)
+  src: [host=127.0.0.1, port=38089]
+  dst: [host=127.0.0.1, port=38088]
+
+tcp4 (established)
+  src: [host=127.0.0.1, port=38090]
+  dst: [host=127.0.0.1, port=38091]
+
+tcp4 (established)
+  src: [host=127.0.0.1, port=38091]
+  dst: [host=127.0.0.1, port=38090]
+
+tcp4 (established)
+  src: [host=127.0.0.1, port=38097]
+  dst: [host=127.0.0.1, port=50446]
+
+tcp4 (listen)
+  src: [host=127.0.0.1, port=48080]
+  dst: [host=0.0.0.0, port=0]
+
+tcp4 (established)
+  src: [host=127.0.0.1, port=48080]
+  dst: [host=127.0.0.1, port=1963]
+
+tcp4 (established)
+  src: [host=127.0.0.1, port=48080]
+  dst: [host=127.0.0.1, port=22175]
+
+tcp4 (established)
+  src: [host=127.0.0.1, port=48080]
+  dst: [host=127.0.0.1, port=57267]
+
+tcp4 (established)
+  src: [host=127.0.0.1, port=49669]
+  dst: [host=127.0.0.1, port=6379]
+
+tcp4 (established)
+  src: [host=127.0.0.1, port=49670]
+  dst: [host=127.0.0.1, port=6379]
+
+tcp4 (established)
+  src: [host=127.0.0.1, port=50266]
+  dst: [host=127.0.0.1, port=50267]
+
+tcp4 (established)
+  src: [host=127.0.0.1, port=50267]
+  dst: [host=127.0.0.1, port=50266]
+
+tcp4 (established)
+  src: [host=127.0.0.1, port=50305]
+  dst: [host=127.0.0.1, port=50306]
+
+tcp4 (established)
+  src: [host=127.0.0.1, port=50306]
+  dst: [host=127.0.0.1, port=50305]
+
+tcp4 (established)
+  src: [host=127.0.0.1, port=50313]
+  dst: [host=127.0.0.1, port=50314]
+
+tcp4 (established)
+  src: [host=127.0.0.1, port=50314]
+  dst: [host=127.0.0.1, port=50313]
+
+tcp4 (listen)
+  src: [host=127.0.0.1, port=50446]
+  dst: [host=0.0.0.0, port=0]
+
+tcp4 (established)
+  src: [host=127.0.0.1, port=50446]
+  dst: [host=127.0.0.1, port=6509]
+
+tcp4 (established)
+  src: [host=127.0.0.1, port=50446]
+  dst: [host=127.0.0.1, port=26501]
+
+tcp4 (established)
+  src: [host=127.0.0.1, port=50446]
+  dst: [host=127.0.0.1, port=38097]
+
+tcp4 (established)
+  src: [host=127.0.0.1, port=57267]
+  dst: [host=127.0.0.1, port=48080]
+
+tcp4 (listen)
+  src: [host=172.25.160.1, port=139]
+  dst: [host=0.0.0.0, port=0]
+
+tcp4 (listen)
+  src: [host=192.168.1.4, port=139]
+  dst: [host=0.0.0.0, port=0]
+
+tcp4 (established)
+  src: [host=192.168.1.4, port=2275]
+  dst: [host=52.168.117.168, port=443]
+
+tcp4 (established)
+  src: [host=192.168.1.4, port=15947]
+  dst: [host=52.175.136.182, port=443]
+
+tcp4 (established)
+  src: [host=192.168.1.4, port=18890]
+  dst: [host=34.107.204.85, port=443]
+
+tcp4 (established)
+  src: [host=192.168.1.4, port=18911]
+  dst: [host=34.111.138.51, port=443]
+
+tcp4 (established)
+  src: [host=192.168.1.4, port=33111]
+  dst: [host=18.97.36.74, port=443]
+
+tcp4 (established)
+  src: [host=192.168.1.4, port=36117]
+  dst: [host=52.123.173.237, port=443]
+
+tcp4 (established)
+  src: [host=192.168.1.4, port=44822]
+  dst: [host=140.82.113.26, port=443]
+
+tcp4 (established)
+  src: [host=192.168.1.4, port=48333]
+  dst: [host=4.213.25.242, port=443]
+
+tcp4 (established)
+  src: [host=192.168.1.4, port=48337]
+  dst: [host=4.213.25.242, port=443]
+
+tcp4 (established)
+  src: [host=192.168.1.4, port=49412]
+  dst: [host=4.213.25.242, port=443]
+
+tcp4 (established)
+  src: [host=192.168.1.4, port=59539]
+  dst: [host=34.107.243.93, port=443]
+
+tcp4 (listen)
+  src: [host=192.168.56.1, port=139]
+  dst: [host=0.0.0.0, port=0]
+
+tcp6 (listen)
+  src: [host=[::], port=135]
+  dst: [host=[::], port=0]
+
+tcp6 (listen)
+  src: [host=[::], port=445]
+  dst: [host=[::], port=0]
+
+tcp6 (listen)
+  src: [host=[::], port=2179]
+  dst: [host=[::], port=0]
+
+tcp6 (listen)
+  src: [host=[::], port=5357]
+  dst: [host=[::], port=0]
+
+tcp6 (listen)
+  src: [host=[::], port=8834]
+  dst: [host=[::], port=0]
+
+tcp6 (listen)
+  src: [host=[::], port=49664]
+  dst: [host=[::], port=0]
+
+tcp6 (listen)
+  src: [host=[::], port=49665]
+  dst: [host=[::], port=0]
+
+tcp6 (listen)
+  src: [host=[::], port=49666]
+  dst: [host=[::], port=0]
+
+tcp6 (listen)
+  src: [host=[::], port=49667]
+  dst: [host=[::], port=0]
+
+tcp6 (listen)
+  src: [host=[::], port=49668]
+  dst: [host=[::], port=0]
+
+tcp6 (listen)
+  src: [host=[::], port=49679]
+  dst: [host=[::], port=0]
+
+tcp6 (listen)
+  src: [host=[::1], port=42050]
+  dst: [host=[::], port=0]
+
+tcp6 (established)
+  src: [host=[2401:4900:882f:b449:f506:e6ed:3168:1f98], port=11443]
+  dst: [host=[2607:6bc0::10], port=443]
+
+tcp6 (established)
+  src: [host=[2401:4900:882f:b449:f506:e6ed:3168:1f98], port=14764]
+  dst: [host=[2606:4700:83b2:7cbc:c23b:8a3:5ff2:75c4], port=443]
+
+tcp6 (established)
+  src: [host=[2401:4900:882f:b449:f506:e6ed:3168:1f98], port=17139]
+  dst: [host=[2603:1040:f02:e::1ba], port=443]
+
+tcp6 (established)
+  src: [host=[2401:4900:882f:b449:f506:e6ed:3168:1f98], port=20454]
+  dst: [host=[2603:1046:c06:c14::2], port=443]
+
+tcp6 (established)
+  src: [host=[2401:4900:882f:b449:f506:e6ed:3168:1f98], port=21336]
+  dst: [host=[2606:4700:83b1:c4f:6afe:8a3:a873:e7f], port=443]
+
+tcp6 (established)
+  src: [host=[2401:4900:882f:b449:f506:e6ed:3168:1f98], port=28873]
+  dst: [host=[2603:1046:c06:cc1::2], port=443]
+
+tcp6 (established)
+  src: [host=[2401:4900:882f:b449:f506:e6ed:3168:1f98], port=29760]
+  dst: [host=[2404:6800:4003:c02::bc], port=5228]
+
+tcp6 (established)
+  src: [host=[2401:4900:882f:b449:f506:e6ed:3168:1f98], port=43648]
+  dst: [host=[2606:4700:83b1:d8b7:9a3b:8a4:ccf5:ac50], port=443]
+
+tcp6 (established)
+  src: [host=[2401:4900:882f:b449:f506:e6ed:3168:1f98], port=43726]
+  dst: [host=[2606:4700:83b1:d8b7:9afe:8a3:ccf5:ac50], port=443]
+
+tcp6 (established)
+  src: [host=[2401:4900:882f:b449:f506:e6ed:3168:1f98], port=48063]
+  dst: [host=[2603:1046:c04:80d::2], port=443]
+
+tcp6 (established)
+  src: [host=[2401:4900:882f:b449:f506:e6ed:3168:1f98], port=48801]
+  dst: [host=[2603:1040:5:3::a], port=443]
+
+tcp6 (established)
+  src: [host=[2401:4900:882f:b449:f506:e6ed:3168:1f98], port=51707]
+  dst: [host=[2603:1063:14::7a], port=443]
+
+tcp6 (established)
+  src: [host=[2401:4900:882f:b449:f506:e6ed:3168:1f98], port=55140]
+  dst: [host=[2600:140f:3::17c7:42c9], port=443]
+
+tcp6 (established)
+  src: [host=[2401:4900:882f:b449:f506:e6ed:3168:1f98], port=58574]
+  dst: [host=[2404:6800:4003:c02::bc], port=5228]
+
+tcp6 (established)
+  src: [host=[2401:4900:882f:b449:f506:e6ed:3168:1f98], port=64075]
+  dst: [host=[2606:50c0:8001::154], port=443]
+
+udp4 (listen)
+  src: [host=0.0.0.0, port=53]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=0.0.0.0, port=3702]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=0.0.0.0, port=3702]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=0.0.0.0, port=5050]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=0.0.0.0, port=5353]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=0.0.0.0, port=5353]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=0.0.0.0, port=5353]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=0.0.0.0, port=5353]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=0.0.0.0, port=5353]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=0.0.0.0, port=5353]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=0.0.0.0, port=5353]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=0.0.0.0, port=5353]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=0.0.0.0, port=5353]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=0.0.0.0, port=5353]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=0.0.0.0, port=5353]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=0.0.0.0, port=5353]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=0.0.0.0, port=5353]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=0.0.0.0, port=5353]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=0.0.0.0, port=5353]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=0.0.0.0, port=5353]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=0.0.0.0, port=5353]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=0.0.0.0, port=5353]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=0.0.0.0, port=5353]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=0.0.0.0, port=5353]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=0.0.0.0, port=5353]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=0.0.0.0, port=5355]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=0.0.0.0, port=49696]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=0.0.0.0, port=50087]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=0.0.0.0, port=50088]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=0.0.0.0, port=51384]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=0.0.0.0, port=53453]
+  dst: [host=*, port=*]
+
+udp4 (established)
+  src: [host=0.0.0.0, port=56563]
+  dst: [host=0.0.0.2, port=443]
+
+udp4 (listen)
+  src: [host=0.0.0.0, port=57359]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=0.0.0.0, port=59775]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=0.0.0.0, port=61075]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=0.0.0.0, port=61636]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=0.0.0.0, port=62805]
+  dst: [host=*, port=*]
+
+udp4 (established)
+  src: [host=0.0.0.0, port=62853]
+  dst: [host=95.242.117.196, port=443]
+
+udp4 (listen)
+  src: [host=0.0.0.0, port=62869]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=0.0.0.0, port=62870]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=0.0.0.0, port=64766]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=127.0.0.1, port=1900]
+  dst: [host=*, port=*]
+
+udp4 (established)
+  src: [host=127.0.0.1, port=49397]
+  dst: [host=127.0.0.1, port=49397]
+
+udp4 (listen)
+  src: [host=127.0.0.1, port=50245]
+  dst: [host=*, port=*]
+
+udp4 (established)
+  src: [host=127.0.0.1, port=64833]
+  dst: [host=127.0.0.1, port=64833]
+
+udp4 (listen)
+  src: [host=172.25.160.1, port=67]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=172.25.160.1, port=68]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=172.25.160.1, port=137]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=172.25.160.1, port=138]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=172.25.160.1, port=1900]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=172.25.160.1, port=2177]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=172.25.160.1, port=5353]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=172.25.160.1, port=50246]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=192.168.1.4, port=137]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=192.168.1.4, port=138]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=192.168.1.4, port=1900]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=192.168.1.4, port=2177]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=192.168.1.4, port=5353]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=192.168.1.4, port=50244]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=192.168.56.1, port=137]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=192.168.56.1, port=138]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=192.168.56.1, port=1900]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=192.168.56.1, port=2177]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=192.168.56.1, port=5353]
+  dst: [host=*, port=*]
+
+udp4 (listen)
+  src: [host=192.168.56.1, port=50243]
+  dst: [host=*, port=*]
+
+udp6 (listen)
+  src: [host=[::], port=3702]
+  dst: [host=*, port=*]
+
+udp6 (listen)
+  src: [host=[::], port=3702]
+  dst: [host=*, port=*]
+
+udp6 (listen)
+  src: [host=[::], port=5353]
+  dst: [host=*, port=*]
+
+udp6 (listen)
+  src: [host=[::], port=5353]
+  dst: [host=*, port=*]
+
+udp6 (listen)
+  src: [host=[::], port=5353]
+  dst: [host=*, port=*]
+
+udp6 (listen)
+  src: [host=[::], port=5353]
+  dst: [host=*, port=*]
+
+udp6 (listen)
+  src: [host=[::], port=5353]
+  dst: [host=*, port=*]
+
+udp6 (listen)
+  src: [host=[::], port=5353]
+  dst: [host=*, port=*]
+
+udp6 (listen)
+  src: [host=[::], port=5353]
+  dst: [host=*, port=*]
+
+udp6 (listen)
+  src: [host=[::], port=5353]
+  dst: [host=*, port=*]
+
+udp6 (listen)
+  src: [host=[::], port=5353]
+  dst: [host=*, port=*]
+
+udp6 (listen)
+  src: [host=[::], port=5353]
+  dst: [host=*, port=*]
+
+udp6 (listen)
+  src: [host=[::], port=5353]
+  dst: [host=*, port=*]
+
+udp6 (listen)
+  src: [host=[::], port=5355]
+  dst: [host=*, port=*]
+
+udp6 (listen)
+  src: [host=[::], port=49697]
+  dst: [host=*, port=*]
+
+udp6 (listen)
+  src: [host=[::], port=50087]
+  dst: [host=*, port=*]
+
+udp6 (listen)
+  src: [host=[::], port=50088]
+  dst: [host=*, port=*]
+
+udp6 (listen)
+  src: [host=[::], port=51384]
+  dst: [host=*, port=*]
+
+udp6 (established)
+  src: [host=[::], port=56563]
+  dst: [host=[2603:1046:c06:c4e::2], port=443]
+
+udp6 (listen)
+  src: [host=[::], port=59775]
+  dst: [host=*, port=*]
+
+udp6 (listen)
+  src: [host=[::], port=61637]
+  dst: [host=*, port=*]
+
+udp6 (established)
+  src: [host=[::], port=62853]
+  dst: [host=[2606:4700:83b2:7cbc:c2fd:8a3:5ff2:75c4], port=443]
+
+udp6 (listen)
+  src: [host=[::], port=62871]
+  dst: [host=*, port=*]
+
+udp6 (listen)
+  src: [host=[::1], port=1900]
+  dst: [host=*, port=*]
+
+udp6 (listen)
+  src: [host=[::1], port=5353]
+  dst: [host=*, port=*]
+
+udp6 (listen)
+  src: [host=[::1], port=50241]
+  dst: [host=*, port=*]
+
+udp6 (listen)
+  src: [host=[2401:4900:882f:b449:ad97:be5f:a77f:4e23], port=2177]
+  dst: [host=*, port=*]
+
+udp6 (listen)
+  src: [host=[2401:4900:882f:b449:f506:e6ed:3168:1f98], port=2177]
+  dst: [host=*, port=*]
+
+udp6 (listen)
+  src: [host=[fe80::4be0:f395:12ce:f2e%20], port=1900]
+  dst: [host=*, port=*]
+
+udp6 (listen)
+  src: [host=[fe80::4be0:f395:12ce:f2e%20], port=2177]
+  dst: [host=*, port=*]
+
+udp6 (listen)
+  src: [host=[fe80::4be0:f395:12ce:f2e%20], port=50239]
+  dst: [host=*, port=*]
+
+udp6 (listen)
+  src: [host=[fe80::883c:10ba:d55e:2d0e%3], port=1900]
+  dst: [host=*, port=*]
+
+udp6 (listen)
+  src: [host=[fe80::883c:10ba:d55e:2d0e%3], port=2177]
+  dst: [host=*, port=*]
+
+udp6 (listen)
+  src: [host=[fe80::883c:10ba:d55e:2d0e%3], port=50240]
+  dst: [host=*, port=*]
+
+udp6 (listen)
+  src: [host=[fe80::d4c0:3458:31df:bf12%49], port=1900]
+  dst: [host=*, port=*]
+
+udp6 (listen)
+  src: [host=[fe80::d4c0:3458:31df:bf12%49], port=2177]
+  dst: [host=*, port=*]
+
+udp6 (listen)
+  src: [host=[fe80::d4c0:3458:31df:bf12%49], port=50242]
+  dst: [host=*, port=*]
+
+"
+"69826","","","None","localhost","tcp","8834","HTTP Cookie 'secure' Property Transport Mismatch","The remote web server sent out a cookie with a secure property that
+does not match the transport on which it was sent.","The remote web server sends out cookies to clients with a 'secure'
+property that does not match the transport, HTTP or HTTPS, over which
+they were received.  This may occur in two forms :
+
+  1. The cookie is sent over HTTP, but has the 'secure'
+     property set, indicating that it should only be sent
+     over a secure, encrypted transport such as HTTPS.
+     This should not happen.
+
+  2. The cookie is sent over HTTPS, but has no 'secure'
+     property set, indicating that it may be sent over both
+     HTTP and HTTPS transports. This is common, but care
+     should be taken to ensure that the 'secure' property
+     not being set is deliberate.","n/a","https://tools.ietf.org/html/rfc6265","
+The following cookies do not have the 'secure' property enabled, despite being served over HTTPS :
+  
+  Domain   : 
+  Path     : /
+  Name     : session_3000_0
+  Value    : 
+  Secure   : false
+  HttpOnly : true
+
+  Domain   : 
+  Path     : / HttpOnly/
+  Name     : tzname
+  Value    : India Standard Time
+  Secure   : false
+  HttpOnly : false
+"
+"85601","","","None","localhost","tcp","3000","Web Application Cookies Not Marked HttpOnly","HTTP session cookies might be vulnerable to cross-site scripting
+attacks.","The remote web application sets various cookies throughout a user's
+unauthenticated and authenticated session. However, one or more of
+those cookies are not marked 'HttpOnly', meaning that a malicious
+client-side script, such as JavaScript, could read them. The HttpOnly
+flag is a security mechanism to protect against cross-site scripting
+attacks, which was proposed by Microsoft and initially implemented in
+Internet Explorer. All modern browsers now support it.
+
+Note that this plugin detects all general cookies missing the HttpOnly
+cookie flag, whereas plugin 48432 (Web Application Session Cookies
+Not Marked HttpOnly) will only detect session cookies from an
+authenticated session missing the HttpOnly cookie flag.","Each cookie should be carefully reviewed to determine if it contains
+sensitive data or is relied upon for a security decision.
+
+If possible, add the 'HttpOnly' attribute to all session cookies
+and any cookies containing sensitive data.","https://www.owasp.org/index.php/HttpOnly","
+The following cookie does not set the HttpOnly cookie flag :
+
+Name : tzname
+Path : / HttpOnly/
+Value : India Standard Time
+Domain : 
+Version : 
+Expires : 
+Comment : 
+Secure : false
+Httponly : false
+Port : 
+
+"
+"85601","","","None","localhost","tcp","8834","Web Application Cookies Not Marked HttpOnly","HTTP session cookies might be vulnerable to cross-site scripting
+attacks.","The remote web application sets various cookies throughout a user's
+unauthenticated and authenticated session. However, one or more of
+those cookies are not marked 'HttpOnly', meaning that a malicious
+client-side script, such as JavaScript, could read them. The HttpOnly
+flag is a security mechanism to protect against cross-site scripting
+attacks, which was proposed by Microsoft and initially implemented in
+Internet Explorer. All modern browsers now support it.
+
+Note that this plugin detects all general cookies missing the HttpOnly
+cookie flag, whereas plugin 48432 (Web Application Session Cookies
+Not Marked HttpOnly) will only detect session cookies from an
+authenticated session missing the HttpOnly cookie flag.","Each cookie should be carefully reviewed to determine if it contains
+sensitive data or is relied upon for a security decision.
+
+If possible, add the 'HttpOnly' attribute to all session cookies
+and any cookies containing sensitive data.","https://www.owasp.org/index.php/HttpOnly","
+The following cookie does not set the HttpOnly cookie flag :
+
+Name : tzname
+Path : / HttpOnly/
+Value : India Standard Time
+Domain : 
+Version : 
+Expires : 
+Comment : 
+Secure : false
+Httponly : false
+Port : 
+
+"
+"85601","","","None","localhost","tcp","49682","Web Application Cookies Not Marked HttpOnly","HTTP session cookies might be vulnerable to cross-site scripting
+attacks.","The remote web application sets various cookies throughout a user's
+unauthenticated and authenticated session. However, one or more of
+those cookies are not marked 'HttpOnly', meaning that a malicious
+client-side script, such as JavaScript, could read them. The HttpOnly
+flag is a security mechanism to protect against cross-site scripting
+attacks, which was proposed by Microsoft and initially implemented in
+Internet Explorer. All modern browsers now support it.
+
+Note that this plugin detects all general cookies missing the HttpOnly
+cookie flag, whereas plugin 48432 (Web Application Session Cookies
+Not Marked HttpOnly) will only detect session cookies from an
+authenticated session missing the HttpOnly cookie flag.","Each cookie should be carefully reviewed to determine if it contains
+sensitive data or is relied upon for a security decision.
+
+If possible, add the 'HttpOnly' attribute to all session cookies
+and any cookies containing sensitive data.","https://www.owasp.org/index.php/HttpOnly","
+The following cookie does not set the HttpOnly cookie flag :
+
+Name : tzname
+Path : / HttpOnly/
+Value : India Standard Time
+Domain : 
+Version : 
+Expires : 
+Comment : 
+Secure : false
+Httponly : false
+Port : 
+
+"
+"85602","","","None","localhost","tcp","3000","Web Application Cookies Not Marked Secure","HTTP session cookies might be transmitted in cleartext.","The remote web application sets various cookies throughout a user's
+unauthenticated and authenticated session. However, there are
+instances where the application is running over unencrypted HTTP or
+the cookies are not marked 'secure', meaning the browser could send
+them back over an unencrypted link under certain circumstances. As a
+result, it may be possible for a remote attacker to intercept these
+cookies.
+
+Note that this plugin detects all general cookies missing the 'secure'
+cookie flag, whereas plugin 49218 (Web Application Session Cookies
+Not Marked Secure) will only detect session cookies from an
+authenticated session missing the secure cookie flag.","Each cookie should be carefully reviewed to determine if it contains
+sensitive data or is relied upon for a security decision.
+
+If possible, ensure all communication occurs over an encrypted channel
+and add the 'secure' attribute to all session cookies or any cookies
+containing sensitive data.","https://www.owasp.org/index.php/SecureFlag","
+The following cookies do not set the secure cookie flag :
+
+Name : tzname
+Path : / HttpOnly/
+Value : India Standard Time
+Domain : 
+Version : 
+Expires : 
+Comment : 
+Secure : false
+Httponly : false
+Port : 
+
+
+Name : session_3000_0
+Path : /
+Value : 
+Domain : 
+Version : 
+Expires : 
+Comment : 
+Secure : false
+Httponly : true
+Port : 
+
+"
+"85602","","","None","localhost","tcp","8834","Web Application Cookies Not Marked Secure","HTTP session cookies might be transmitted in cleartext.","The remote web application sets various cookies throughout a user's
+unauthenticated and authenticated session. However, there are
+instances where the application is running over unencrypted HTTP or
+the cookies are not marked 'secure', meaning the browser could send
+them back over an unencrypted link under certain circumstances. As a
+result, it may be possible for a remote attacker to intercept these
+cookies.
+
+Note that this plugin detects all general cookies missing the 'secure'
+cookie flag, whereas plugin 49218 (Web Application Session Cookies
+Not Marked Secure) will only detect session cookies from an
+authenticated session missing the secure cookie flag.","Each cookie should be carefully reviewed to determine if it contains
+sensitive data or is relied upon for a security decision.
+
+If possible, ensure all communication occurs over an encrypted channel
+and add the 'secure' attribute to all session cookies or any cookies
+containing sensitive data.","https://www.owasp.org/index.php/SecureFlag","
+The following cookies do not set the secure cookie flag :
+
+Name : tzname
+Path : / HttpOnly/
+Value : India Standard Time
+Domain : 
+Version : 
+Expires : 
+Comment : 
+Secure : false
+Httponly : false
+Port : 
+
+
+Name : session_3000_0
+Path : /
+Value : 
+Domain : 
+Version : 
+Expires : 
+Comment : 
+Secure : false
+Httponly : true
+Port : 
+
+"
+"85602","","","None","localhost","tcp","49682","Web Application Cookies Not Marked Secure","HTTP session cookies might be transmitted in cleartext.","The remote web application sets various cookies throughout a user's
+unauthenticated and authenticated session. However, there are
+instances where the application is running over unencrypted HTTP or
+the cookies are not marked 'secure', meaning the browser could send
+them back over an unencrypted link under certain circumstances. As a
+result, it may be possible for a remote attacker to intercept these
+cookies.
+
+Note that this plugin detects all general cookies missing the 'secure'
+cookie flag, whereas plugin 49218 (Web Application Session Cookies
+Not Marked Secure) will only detect session cookies from an
+authenticated session missing the secure cookie flag.","Each cookie should be carefully reviewed to determine if it contains
+sensitive data or is relied upon for a security decision.
+
+If possible, ensure all communication occurs over an encrypted channel
+and add the 'secure' attribute to all session cookies or any cookies
+containing sensitive data.","https://www.owasp.org/index.php/SecureFlag","
+The following cookies do not set the secure cookie flag :
+
+Name : tzname
+Path : / HttpOnly/
+Value : India Standard Time
+Domain : 
+Version : 
+Expires : 
+Comment : 
+Secure : false
+Httponly : false
+Port : 
+
+
+Name : session_3000_0
+Path : /
+Value : 
+Domain : 
+Version : 
+Expires : 
+Comment : 
+Secure : false
+Httponly : true
+Port : 
+
+"
+"91634","","","None","localhost","tcp","3000","HyperText Transfer Protocol (HTTP) Redirect Information","The remote web server redirects requests to the root directory.","The remote web server issues an HTTP redirect when requesting the root
+directory of the web server.
+
+This plugin is informational only and does not denote a security
+problem.","Analyze the redirect(s) to verify that this is valid operation for
+your web server and/or application.","","
+  Request         : http://localhost:3000/
+  HTTP response   : HTTP/1.1 302 Found
+  Redirect to     : http://localhost:3000/lua/login.lua?referer=localhost%3A3000%2F
+  Redirect type   : 30x redirect
+
+  Final page      : http://localhost:3000/lua/login.lua?referer=localhost%3A3000%2F
+  HTTP response   : HTTP/1.1 200 OK
+
+"
+"91815","","","None","localhost","tcp","3000","Web Application Sitemap","The remote web server hosts linkable content that can be crawled by
+Nessus.","The remote web server contains linkable content that can be used to
+gather information about a target.","n/a","http://www.nessus.org/u?5496c8d9","
+The following sitemap was created from crawling linkable content on the target host :
+
+  - http://localhost:3000/dist/ntopng.css
+  - http://localhost:3000/dist/third-party.css
+  - http://localhost:3000/dist/white-mode.css
+  - http://localhost:3000/lua/login.lua?reason=wrong-credentials
+  - http://localhost:3000/lua/login.lua?referer=localhost%3A3000%2F
+  - http://localhost:3000/lua/login.lua?referer=localhost%3A3000%2Fdist
+  - http://localhost:3000/lua/login.lua?referer=localhost%3A3000%2Ffavicon.ico
+  - http://localhost:3000/lua/login.lua?referer=localhost%3A3000%2Flua
+
+Attached is a copy of the sitemap file.
+"
+"91815","","","None","localhost","tcp","8834","Web Application Sitemap","The remote web server hosts linkable content that can be crawled by
+Nessus.","The remote web server contains linkable content that can be used to
+gather information about a target.","n/a","http://www.nessus.org/u?5496c8d9","
+The following sitemap was created from crawling linkable content on the target host :
+
+  - https://localhost:8834/
+  - https://localhost:8834/nessus6.css
+  - https://localhost:8834/tenable_links.css?v=ac05d80f1e3731b79d12103cdf9367fc
+  - https://localhost:8834/wizard_templates.css?v=963bf05a9ad52be338883f6ba80048a1
+
+Attached is a copy of the sitemap file.
+"
+"91815","","","None","localhost","tcp","49682","Web Application Sitemap","The remote web server hosts linkable content that can be crawled by
+Nessus.","The remote web server contains linkable content that can be used to
+gather information about a target.","n/a","http://www.nessus.org/u?5496c8d9","
+The following sitemap was created from crawling linkable content on the target host :
+
+  - http://localhost:49682/
+
+Attached is a copy of the sitemap file.
+"
+"97993","","","None","localhost","tcp","0","OS Identification and Installed Software Enumeration over SSH v2 (Using New SSH Library)","Information about the remote host can be disclosed via an
+authenticated session.","Nessus was able to login to the remote host using SSH or local
+commands and extract the list of installed packages.","n/a","","
+Nessus can run commands on localhost to check if patches are applied.
+
+Credentialed checks of Windows are not supported using SSH.
+
+The remote host is not currently supported by this plugin.
+
+Runtime : 1.113352 seconds
+"
+"100669","","","None","localhost","tcp","3000","Web Application Cookies Are Expired","HTTP cookies have an 'Expires' attribute that is set with a past date
+or time.","The remote web application sets various cookies throughout a user's
+unauthenticated and authenticated session. However, Nessus has
+detected that one or more of the cookies have an 'Expires' attribute
+that is set with a past date or time, meaning that these cookies will
+be removed by the browser.","Each cookie should be carefully reviewed to determine if it contains
+sensitive data or is relied upon for a security decision.
+
+If needed, set an expiration date in the future so the cookie will
+persist or remove the Expires cookie attribute altogether to convert
+the cookie to a session cookie.","https://tools.ietf.org/html/rfc6265","
+The following cookie is expired :
+
+Name : session
+Path : /
+Value : 
+Domain : 
+Version : 
+Expires : 
+Comment : 
+Secure : 0
+Httponly : 1
+Port : 
+
+"
+"100669","","","None","localhost","tcp","8834","Web Application Cookies Are Expired","HTTP cookies have an 'Expires' attribute that is set with a past date
+or time.","The remote web application sets various cookies throughout a user's
+unauthenticated and authenticated session. However, Nessus has
+detected that one or more of the cookies have an 'Expires' attribute
+that is set with a past date or time, meaning that these cookies will
+be removed by the browser.","Each cookie should be carefully reviewed to determine if it contains
+sensitive data or is relied upon for a security decision.
+
+If needed, set an expiration date in the future so the cookie will
+persist or remove the Expires cookie attribute altogether to convert
+the cookie to a session cookie.","https://tools.ietf.org/html/rfc6265","
+The following cookie is expired :
+
+Name : session
+Path : /
+Value : 
+Domain : 
+Version : 
+Expires : 
+Comment : 
+Secure : 0
+Httponly : 1
+Port : 
+
+"
+"100669","","","None","localhost","tcp","49682","Web Application Cookies Are Expired","HTTP cookies have an 'Expires' attribute that is set with a past date
+or time.","The remote web application sets various cookies throughout a user's
+unauthenticated and authenticated session. However, Nessus has
+detected that one or more of the cookies have an 'Expires' attribute
+that is set with a past date or time, meaning that these cookies will
+be removed by the browser.","Each cookie should be carefully reviewed to determine if it contains
+sensitive data or is relied upon for a security decision.
+
+If needed, set an expiration date in the future so the cookie will
+persist or remove the Expires cookie attribute altogether to convert
+the cookie to a session cookie.","https://tools.ietf.org/html/rfc6265","
+The following cookie is expired :
+
+Name : session
+Path : /
+Value : 
+Domain : 
+Version : 
+Expires : 
+Comment : 
+Secure : 0
+Httponly : 1
+Port : 
+
+"
+"100871","","","None","localhost","tcp","445","Microsoft Windows SMB Versions Supported (remote check)","It was possible to obtain information about the version of SMB running
+on the remote host.","Nessus was able to obtain the version of SMB running on the remote
+host by sending an authentication request to port 139 or 445.
+
+Note that this plugin is a remote check and does not work on agents.","n/a","","
+The remote host supports the following versions of SMB :
+  SMBv2
+"
+"106716","","","None","localhost","tcp","445","Microsoft Windows SMB2 and SMB3 Dialects Supported (remote check)","It was possible to obtain information about the dialects of SMB2 and SMB3 available
+on the remote host.","Nessus was able to obtain the set of SMB2 and SMB3 dialects running on the remote
+host by sending an authentication request to port 139 or 445.","n/a","","
+The remote host supports the following SMB dialects :
+	_version_  _introduced in windows version_
+	2.0.2      Windows 2008  
+	2.1        Windows 7     
+	3.0        Windows 8     
+	3.0.2      Windows 8.1   
+	3.1.1      Windows 10    
+
+The remote host does NOT support the following SMB dialects :
+	_version_  _introduced in windows version_
+	2.2.2      Windows 8 Beta
+	2.2.4      Windows 8 Beta
+	3.1        Windows 10    
+"
+"117886","","","None","localhost","tcp","0","OS Security Patch Assessment Not Available","OS Security Patch Assessment is not available.","OS Security Patch Assessment is not available on the remote host.
+This does not necessarily indicate a problem with the scan.
+Credentials may not have been provided, OS security patch assessment
+may not be supported for the target, the target may not have been
+identified, or another issue may have occurred that prevented OS
+security patch assessment from being available. See plugin output for
+details.
+
+This plugin reports non-failure information impacting the availability
+of OS Security Patch Assessment. Failure information is reported by
+plugin 21745 : 'OS Security Patch Assessment failed'.  If a target
+host is not supported for OS Security Patch Assessment, plugin
+110695 : 'OS Security Patch Assessment Checks Not Supported' will
+report concurrently with this plugin.","n/a","","
+The following issues were reported :
+
+  - Plugin      : ssh_get_info2.nasl
+    Plugin ID   : 97993
+    Plugin Name : OS Identification and Installed Software Enumeration over SSH v2 (Using New SSH Library)
+    Protocol    : LOCALHOST
+    Message     : 
+Credentialed checks of Windows are not supported using SSH.
+"
+"136318","","","None","localhost","tcp","8834","TLS Version 1.2 Protocol Detection","The remote service encrypts traffic using a version of TLS.","The remote service accepts connections encrypted using TLS 1.2.","N/A","https://tools.ietf.org/html/rfc5246","TLSv1.2 is enabled and the server supports at least one cipher."
+"209654","","","None","localhost","tcp","0","OS Fingerprints Detected","Multiple OS fingerprints were detected.","Using a combination of remote probes (TCP/IP, SMB, HTTP, NTP, SNMP, etc), 
+it was possible to gather one or more fingerprints from the remote system. 
+While the highest-confidence result was reported in plugin 11936, “OS Identification”, 
+the complete set of fingerprints detected are reported here.","n/a","","
+Following OS Fingerprints were found
+
+Remote operating system : Windows 11
+Confidence level : 70
+Method : Misc
+Type : general-purpose
+Fingerprint : unknown
+
+Remote operating system : Windows 11
+Confidence level : 70
+Method : HTTP
+Type : general-purpose
+Fingerprint : HTTP:Server: Microsoft-HTTPAPI/2.0
+
+"
+"277650","","","None","localhost","tcp","8834","Remote Services Not Using Post-Quantum Ciphers","Reports remote services that do not offer post-quantum ciphers.","This plugin reports network services that do not offer post-quantum
+ciphers.  Tenable makes no attempt to determine whether the remote
+service would be vulnerable to a post-quantum attack.
+
+However, cryptography that depends on the classic difficulty of
+solving the discrete logarithm problem or on the classic difficulty
+of large prime factorization is broken by Shor's algorithm.  Examples
+of this are RSA asymmetric encryption and Diffie-Hellman key
+exchange.","n/a","http://www.nessus.org/u?7a390f87
+http://www.nessus.org/u?ad7d6b3b
+http://www.nessus.org/u?1c0c61e0
+http://www.nessus.org/u?5eec4b28","The target TLS server offers no post-quantum ciphers."
+"277654","","","None","localhost","tcp","8834","TLS Supported Groups","The remote service negotiates TLS supported curve groups.","This plugin detects which TLS supported groups entries are supported
+by the remote service.","n/a","","
+These are the TLS supported groups offered by the remote server :
+
+
+TLS supported groups : 
+
+Name                Code
+--------------------------
+secp256r1           0x0017
+x448                0x001e
+secp521r1           0x0019
+secp384r1           0x0018
+x25519              0x001d
+"
+"298387","","","None","localhost","tcp","0","Shor's Harvest Now Decrypt Later","Reports remote services potentially vulnerable to Shor's Algorithm.","This plugin reports network services that may be vulnerable now to
+a future attack by adversaries using a cryptographically relevant
+quantum computer (CRQC). Shor's is a theoretical algorithm that
+leverages the unique ability of quantum computation to do massively
+parallel calculations developed by Peter Shor in 1994.
+
+This algorithm easily computes two classically difficult mathematical
+problems used in modern cryptography; discrete logarithms, and
+factoring numbers formed by multiplying large primes.  Shor's reduces
+both of these problems from taking exponential time in chosen cases
+to being solvable in polynomial time.
+
+Asymmetric encryption algorithms such as RSA, Diffie-Hellman and
+Elliptic Curve Diffie-Hellman are impacted by Shor's Algorithm.  The
+most common uses of these algorithms are in symmetric key
+establishment and authentication.  These uses render Shor's
+Algorithm particularly dangerous because it may give an adversary the
+ability to harvest network communications now, and in the future,
+when a CRQC becomes available, extract the symmetric key and decrypt
+the communication.","Replace affected ciphers with algorithms chosen to resist CRQC attack.","http://www.nessus.org/u?54fba2c1","The TLS service on port 8834/TLSv1.2 offers these ciphers vulnerable to Shor's:
+	TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384
+	TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256
+
+"
